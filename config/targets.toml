@@ -1,0 +1,678 @@
+# Target companies, searched only when Nessim asks ("source big tech / top startups").
+# ATS boards come from colophon-group/jobseek's board registry (apps/crawler/data/boards.csv).
+# tier: big-tech = big tech and frontier AI labs; eu-scaleup = top European startups, Series A and later.
+# Companies without a public ATS board are listed under [[manual]]: Claude sources them by web search.
+
+[[company]]
+name = "OpenAI"
+tier = "big-tech"
+ats = "ashby"
+board = "openai"
+
+[[company]]
+name = "Anthropic"
+tier = "big-tech"
+ats = "greenhouse"
+board = "anthropic"
+
+[[company]]
+name = "ElevenLabs"
+tier = "big-tech"
+ats = "ashby"
+board = "elevenlabs"
+
+[[company]]
+name = "DeepL"
+tier = "big-tech"
+ats = "ashby"
+board = "DeepL"
+
+[[company]]
+name = "Synthesia"
+tier = "big-tech"
+ats = "ashby"
+board = "synthesia"
+
+[[company]]
+name = "Cohere"
+tier = "big-tech"
+ats = "ashby"
+board = "cohere"
+
+[[company]]
+name = "Scale AI"
+tier = "big-tech"
+ats = "greenhouse"
+board = "scaleai"
+
+[[company]]
+name = "DeepMind"
+tier = "big-tech"
+ats = "greenhouse"
+board = "deepmind"
+
+[[company]]
+name = "Stripe"
+tier = "big-tech"
+ats = "greenhouse"
+board = "stripe"
+
+[[company]]
+name = "Notion"
+tier = "big-tech"
+ats = "ashby"
+board = "notion"
+
+[[company]]
+name = "Figma"
+tier = "big-tech"
+ats = "greenhouse"
+board = "figma"
+
+[[company]]
+name = "Datadog"
+tier = "big-tech"
+ats = "greenhouse"
+board = "datadog"
+
+[[company]]
+name = "Deel"
+tier = "big-tech"
+ats = "ashby"
+board = "deel"
+
+[[company]]
+name = "Remote"
+tier = "big-tech"
+ats = "greenhouse"
+board = "remotecom"
+
+[[company]]
+name = "Spotify"
+tier = "big-tech"
+ats = "lever"
+board = "spotify"
+
+[[company]]
+name = "Qonto"
+tier = "eu-scaleup"
+ats = "lever"
+board = "qonto"
+
+[[company]]
+name = "Alan"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "alan"
+
+[[company]]
+name = "Pennylane"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "pennylane"
+
+[[company]]
+name = "Swile"
+tier = "eu-scaleup"
+ats = "lever"
+board = "swile"
+
+[[company]]
+name = "Doctolib"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "doctolib"
+
+[[company]]
+name = "Back Market"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "backmarket"
+
+[[company]]
+name = "Contentsquare"
+tier = "eu-scaleup"
+ats = "lever"
+board = "contentsquare"
+
+[[company]]
+name = "Ledger"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "ledger"
+
+[[company]]
+name = "Dataiku"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "dataiku"
+
+[[company]]
+name = "Mirakl"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "mirakl"
+
+[[company]]
+name = "N26"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "n26"
+
+[[company]]
+name = "Trade Republic"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "traderepublicbank"
+
+[[company]]
+name = "Celonis"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "celonis"
+
+[[company]]
+name = "Monzo"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "monzo"
+
+[[company]]
+name = "Bolt"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "boltv2"
+
+[[company]]
+name = "Lovable"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "lovable"
+
+[[company]]
+name = "Legora"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "legora"
+
+[[company]]
+name = "Helsing"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "helsing"
+
+[[company]]
+name = "Pigment"
+tier = "eu-scaleup"
+ats = "lever"
+board = "pigment"
+
+[[company]]
+name = "Dust"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "dust"
+
+[[company]]
+name = "H Company"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "hcompany"
+
+[[company]]
+name = "Poolside"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "poolside"
+
+[[company]]
+name = "Nabla"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "nabla"
+
+[[company]]
+name = "Vinted"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "vinteden"
+
+[[company]]
+name = "Bitpanda"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "bitpanda"
+
+[[company]]
+name = "TravelPerk"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "perk"
+
+[[company]]
+name = "Typeform"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "typeform"
+
+[[company]]
+name = "Miro"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "realtimeboardglobal"
+
+[[company]]
+name = "GetYourGuide"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "getyourguide"
+
+[[company]]
+name = "Mollie"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "mollie"
+
+[[company]]
+name = "Adyen"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "adyen"
+
+[[company]]
+name = "Picnic"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "teampicnic"
+
+[[company]]
+name = "Oyster"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "oyster"
+
+[[company]]
+name = "Lemlist"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "lemlist"
+
+[[company]]
+name = "Agicap"
+tier = "eu-scaleup"
+ats = "lever"
+board = "agicap"
+
+[[company]]
+name = "Shift Technology"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "shifttechnology"
+
+[[company]]
+name = "Algolia"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "algolia"
+
+[[company]]
+name = "Swan"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "swan"
+
+[[company]]
+name = "Aircall"
+tier = "eu-scaleup"
+ats = "lever"
+board = "aircall"
+
+[[company]]
+name = "Pipedrive"
+tier = "eu-scaleup"
+ats = "lever"
+board = "pipedrive"
+
+[[company]]
+name = "Paddle"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "paddle"
+
+[[company]]
+name = "GoCardless"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "gocardless"
+
+[[company]]
+name = "Checkout.com"
+tier = "eu-scaleup"
+ats = "workday"
+board = "https://checkout.wd3.myworkdayjobs.com/CheckoutCareers"
+
+[[company]]
+name = "Zopa"
+tier = "eu-scaleup"
+ats = "lever"
+board = "zopa"
+
+[[company]]
+name = "Multiverse"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "multiverse"
+
+[[company]]
+name = "Beamery"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "beamery"
+
+[[company]]
+name = "Forto"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "forto"
+
+[[company]]
+name = "Sumup"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "sumup"
+
+[[company]]
+name = "Solaris"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "solarisbank"
+
+[[company]]
+name = "Raisin"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "raisin"
+
+[[company]]
+name = "Enpal"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "enpal"
+
+[[company]]
+name = "Truecaller"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "truecaller"
+
+[[company]]
+name = "Frontify"
+tier = "eu-scaleup"
+ats = "lever"
+board = "frontify"
+
+[[company]]
+name = "Nothing"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "nothing"
+
+[[company]]
+name = "Wayve"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "wayve"
+
+[[company]]
+name = "PhysicsX"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "physicsx"
+
+[[company]]
+name = "Marshmallow"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "marshmallow"
+
+[[company]]
+name = "Thought Machine"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "thought-machine"
+
+[[company]]
+name = "Vestiaire Collective"
+tier = "eu-scaleup"
+ats = "lever"
+board = "vestiairecollective"
+
+[[company]]
+name = "Mews"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "mewssystems"
+
+[[company]]
+name = "Docplanner"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "docplanner"
+
+[[company]]
+name = "Veriff"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "veriff"
+
+[[company]]
+name = "Wolt"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "wolt"
+
+[[company]]
+name = "Supercell"
+tier = "eu-scaleup"
+ats = "ashby"
+board = "supercell"
+
+[[company]]
+name = "Smartly"
+tier = "eu-scaleup"
+ats = "greenhouse"
+board = "smartlyio"
+
+[[manual]]
+name = "Google"
+tier = "big-tech"
+careers = "https://www.google.com/about/careers/applications/jobs/results"
+
+[[manual]]
+name = "Microsoft"
+tier = "big-tech"
+careers = "https://jobs.careers.microsoft.com"
+
+[[manual]]
+name = "Meta"
+tier = "big-tech"
+careers = "https://www.metacareers.com/jobs"
+
+[[manual]]
+name = "Amazon / AWS"
+tier = "big-tech"
+careers = "https://www.amazon.jobs"
+
+[[manual]]
+name = "Apple"
+tier = "big-tech"
+careers = "https://jobs.apple.com"
+
+[[manual]]
+name = "Mistral AI"
+tier = "big-tech"
+careers = "https://jobs.lever.co/mistral"
+
+[[manual]]
+name = "Perplexity"
+tier = "big-tech"
+careers = "https://www.perplexity.ai/hub/careers"
+
+[[manual]]
+name = "Canva"
+tier = "big-tech"
+careers = "https://www.lifeatcanva.com/en/jobs"
+
+[[manual]]
+name = "Revolut"
+tier = "eu-scaleup"
+careers = "https://www.revolut.com/careers"
+
+[[manual]]
+name = "Klarna"
+tier = "eu-scaleup"
+careers = "https://www.klarna.com/careers"
+
+[[manual]]
+name = "Spendesk"
+tier = "eu-scaleup"
+careers = "https://www.spendesk.com/en/careers"
+
+[[manual]]
+name = "PayFit"
+tier = "eu-scaleup"
+careers = "https://payfit.com/careers"
+
+[[manual]]
+name = "Malt"
+tier = "eu-scaleup"
+careers = "https://careers.malt.com"
+
+[[manual]]
+name = "Lydia / Sumeria"
+tier = "eu-scaleup"
+careers = "https://lydia-app.com/careers"
+
+[[manual]]
+name = "Ankorstore"
+tier = "eu-scaleup"
+careers = "https://careers.ankorstore.com"
+
+[[manual]]
+name = "Pleo"
+tier = "eu-scaleup"
+careers = "https://www.pleo.io/en/careers"
+
+[[manual]]
+name = "Photoroom"
+tier = "eu-scaleup"
+careers = "https://www.photoroom.com/company/careers"
+
+[[manual]]
+name = "Glovo"
+tier = "eu-scaleup"
+careers = "https://jobs.glovoapp.com"
+
+[[manual]]
+name = "Factorial"
+tier = "eu-scaleup"
+careers = "https://factorialhr.com/careers"
+
+[[manual]]
+name = "Sennder"
+tier = "eu-scaleup"
+careers = "https://www.sennder.com/careers"
+
+[[manual]]
+name = "bunq"
+tier = "eu-scaleup"
+careers = "https://www.bunq.com/careers"
+
+[[manual]]
+name = "Brevo"
+tier = "eu-scaleup"
+careers = "https://www.brevo.com/careers"
+
+[[manual]]
+name = "Sorare"
+tier = "eu-scaleup"
+careers = "https://sorare.com/careers"
+
+[[manual]]
+name = "ManoMano"
+tier = "eu-scaleup"
+careers = "https://careers.manomano.com"
+
+[[manual]]
+name = "Payhawk"
+tier = "eu-scaleup"
+careers = "https://payhawk.com/careers"
+
+[[manual]]
+name = "Tide"
+tier = "eu-scaleup"
+careers = "https://www.tide.co/careers"
+
+[[manual]]
+name = "Cleo"
+tier = "eu-scaleup"
+careers = "https://web.meetcleo.com/careers"
+
+[[manual]]
+name = "Personio"
+tier = "eu-scaleup"
+careers = "https://www.personio.com/about-personio/careers"
+
+[[manual]]
+name = "Wise"
+tier = "eu-scaleup"
+careers = "https://wise.jobs"
+
+[[manual]]
+name = "Scalable Capital"
+tier = "eu-scaleup"
+careers = "https://careers.smartrecruiters.com/ScalableGmbH"
+
+[[manual]]
+name = "Booksy"
+tier = "eu-scaleup"
+careers = "https://apply.workable.com/booksy-1/"
+
+[[manual]]
+name = "Kiwi.com"
+tier = "eu-scaleup"
+careers = "https://jobs.kiwi.com"
+
+[[manual]]
+name = "Oura"
+tier = "eu-scaleup"
+careers = "https://ouraring.com/careers"
+
+[[manual]]
+name = "Yousign"
+tier = "eu-scaleup"
+careers = "https://yousign.com/careers"
+
+[[manual]]
+name = "Ornikar"
+tier = "eu-scaleup"
+careers = "https://www.ornikar.com/carrieres"
+
+[[manual]]
+name = "Libeo"
+tier = "eu-scaleup"
+careers = "https://libeo.io/careers"
+
+[[manual]]
+name = "Upway"
+tier = "eu-scaleup"
+careers = "https://upway.co/pages/careers"
+
+[[manual]]
+name = "Livestorm"
+tier = "eu-scaleup"
+careers = "https://livestorm.co/careers"
+[[manual]]
+name = "Hugging Face"
+tier = "big-tech"
+careers = "https://apply.workable.com/huggingface"
