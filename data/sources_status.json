@@ -1,70 +1,70 @@
 {
- "remotive": {
-  "ok": true,
-  "jobs": 36,
-  "seconds": 0.3
- },
  "himalayas": {
   "ok": true,
   "jobs": 100,
-  "seconds": 0.3
- },
- "jobscollider": {
-  "ok": true,
-  "jobs": 100,
-  "seconds": 0.5
- },
- "remoteok": {
-  "ok": true,
-  "jobs": 100,
-  "seconds": 0.7
+  "seconds": 0.4
  },
  "workingnomads": {
   "ok": true,
   "jobs": 38,
-  "seconds": 0.8
+  "seconds": 0.4
  },
- "arbeitnow": {
+ "remotive": {
   "ok": true,
-  "jobs": 1500,
-  "seconds": 0.9
+  "jobs": 36,
+  "seconds": 0.4
+ },
+ "jobscollider": {
+  "ok": true,
+  "jobs": 100,
+  "seconds": 0.4
+ },
+ "remoteok": {
+  "ok": true,
+  "jobs": 100,
+  "seconds": 0.6
  },
  "hn": {
   "ok": true,
   "jobs": 197,
-  "seconds": 1.0
+  "seconds": 0.8
  },
  "jobicy": {
   "ok": true,
   "jobs": 400,
-  "seconds": 2.5
+  "seconds": 1.3
+ },
+ "arbeitnow": {
+  "ok": true,
+  "jobs": 1500,
+  "seconds": 1.5
  },
  "weworkremotely": {
   "ok": true,
   "jobs": 557,
-  "seconds": 12.6
+  "seconds": 12.7
  },
  "workday": {
   "ok": true,
   "jobs": 125,
-  "seconds": 71.7
+  "seconds": 52.6
  },
  "jseek": {
   "ok": true,
   "jobs": 171,
-  "seconds": 112.1
+  "seconds": 111.4
  },
  "ats (ashby/greenhouse/lever)": {
   "ok": true,
-  "jobs": 81885,
-  "seconds": 237.3
+  "jobs": 83842,
+  "seconds": 244.6
  },
  "_run": {
-  "at": "2026-12-14T21:38:34.423988+00:00",
-  "collected": 85209,
-  "in_lane": 2495,
-  "unique_roles": 2135,
-  "failed_gates": 1578,
+  "at": "2026-12-14T21:47:37.357426+00:00",
+  "collected": 87166,
+  "in_lane": 2500,
+  "unique_roles": 2137,
+  "failed_gates": 1580,
   "shortlist": 15,
   "candidates": 80
  }
