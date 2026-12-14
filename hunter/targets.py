@@ -25,9 +25,10 @@ from .sources import ats, workday
 
 ROOT = Path(__file__).resolve().parents[1]
 EXTRA_TITLES = re.compile(
-    r"startups?\b|founders? (program|success|ecosystem)|ecosystem|community|developer relations|devrel|"
+    r"startups? (program|marketing|partnerships|ecosystem|success|community)|founders? (program|success|ecosystem)|"
+    r"ecosystem|community (manager|lead|marketing)|developer relations|devrel|"
     r"programs? (manager|lead)|accelerator|venture (partnerships|programs)|market (launch|entry|expansion)|"
-    r"country (lead|manager)|regional marketing|emea marketing|partner(ship)?s?", re.I)
+    r"country (lead|manager)|regional marketing|emea marketing", re.I)
 
 
 def main() -> None:

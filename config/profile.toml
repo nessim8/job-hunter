@@ -36,7 +36,9 @@ exclude = [
   "internship", "stagiaire", "alternance", "apprentice", "working student", "werkstudent",
   "\\bvp\\b", "vice president", "chief", "director", "\\bcmo\\b(?!.*fractional)",
   "recruit", "talent", "customer success", "support", "paid (search|social|media) (specialist|buyer)",
-  "seo specialist", "copywriter$",
+  "seo specialist", "copywriter$", "engineer", "engineering", "technical program", "program manager,? (model|data|technical)",
+  "people (operations|partner)", "\\bhr\\b", "change partner", "business technology", "product manager",
+  "product lead", "finance", "legal", "counsel", "analyst",
 ]
 
 # ------------------------------------------------------------------ GATES
