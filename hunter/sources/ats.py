@@ -29,7 +29,16 @@ def run_engine(since_days: int, refresh: str | None = None, limit: int | None = 
             cmd.append("--refresh-recent")
         if limit:
             cmd += ["--limit", str(limit)]
-        subprocess.run(cmd, check=True)
+        try:
+            subprocess.run(cmd, check=True)
+        except subprocess.CalledProcessError:
+            if not refresh:
+                raise
+            # Board discovery depends on the Wayback Machine / Common Crawl, which can be down.
+            # Fall back to the bundled seed (~4,000 boards) rather than losing the whole source.
+            print("board discovery failed; scanning the bundled seed boards instead")
+            cmd = [c for c in cmd if c not in ("--refresh-boards", "--refresh-recent")]
+            subprocess.run(cmd, check=True)
         return json.loads((out.with_suffix(".json")).read_text(encoding="utf-8"))
 
 

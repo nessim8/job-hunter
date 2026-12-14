@@ -7,6 +7,7 @@ its URL and the `source` field).
 """
 from __future__ import annotations
 
+import time
 from urllib.parse import urlencode
 
 from .. import http
@@ -17,6 +18,7 @@ API = "https://jseek.co/api/v1/search"
 
 def search(q: str, loc: str = "", wm: str = "", etype: str = "", locale: str = "en") -> list[dict]:
     params = {k: v for k, v in {"q": q, "loc": loc, "wm": wm, "etype": etype, "locale": locale}.items() if v}
+    time.sleep(2.5)  # Job Seek allows 30 requests a minute
     data = http.get_json(f"{API}?{urlencode(params)}")
     out = []
     for c in data.get("companies") or []:

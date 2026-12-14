@@ -7,6 +7,7 @@ thousands of jobs, 20 per page, so we search each one by our role keywords.
 from __future__ import annotations
 
 import re
+import time
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
@@ -45,6 +46,7 @@ def fetch_company(name: str, url: str, queries: list[str], pages: int = 3) -> li
     seen: dict[str, dict] = {}
     for q in queries[:6]:
         for offset in range(0, pages * 20, 20):
+            time.sleep(1.5)  # Workday rate-limits fast clients
             data = http.post_json(api, {"appliedFacets": {}, "limit": 20, "offset": offset,
                                         "searchText": q})
             posts = data.get("jobPostings") or []

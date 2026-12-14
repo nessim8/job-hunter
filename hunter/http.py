@@ -5,6 +5,7 @@ import json
 import os
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 CONTACT = os.environ.get("JOB_SCRAPER_CONTACT", "")
@@ -12,7 +13,7 @@ UA = "job-hunter/1.0 (+https://github.com/nessim8/job-hunter)" + (f" {CONTACT}" 
 
 
 def _request(url: str, data: bytes | None = None, headers: dict | None = None,
-             timeout: int = 30, retries: int = 2) -> bytes:
+             timeout: int = 30, retries: int = 3) -> bytes:
     hdrs = {"User-Agent": UA, "Accept": "*/*"}
     hdrs.update(headers or {})
     last: Exception | None = None
@@ -24,8 +25,15 @@ def _request(url: str, data: bytes | None = None, headers: dict | None = None,
                 return r.read()
         except urllib.error.HTTPError as e:
             last = e
+            if e.code in (301, 302, 303, 307, 308) and e.headers.get("Location"):
+                url = urllib.parse.urljoin(url, e.headers["Location"])
+                continue
             if e.code in (400, 401, 403, 404, 410):
                 raise
+            if e.code == 429:
+                wait = e.headers.get("Retry-After", "")
+                time.sleep(min(60, int(wait)) if wait.isdigit() else 15 * (attempt + 1))
+                continue
             time.sleep(2 * (attempt + 1))
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             last = e

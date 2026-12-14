@@ -98,14 +98,16 @@ def jobscollider() -> list[dict]:
 
 
 def weworkremotely() -> list[dict]:
-    out = []
+    out: list[dict] = []
+    errors: list[str] = []
     for cat in ("remote-marketing-jobs", "remote-sales-and-marketing-jobs"):
         try:
             out += parse_rss(http.get_text(f"https://weworkremotely.com/categories/{cat}.rss"),
                              "We Work Remotely", split_company=True)
-        except Exception:  # second category name may not exist; first is the one asked for
-            if cat == "remote-marketing-jobs":
-                raise
+        except Exception as e:
+            errors.append(f"{cat}: {e}")
+    if not out and errors:
+        raise RuntimeError("; ".join(errors))
     return out
 
 
