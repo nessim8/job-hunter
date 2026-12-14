@@ -30,8 +30,9 @@ def run_engine(since_days: int, refresh: str | None = None, limit: int | None = 
         if limit:
             cmd += ["--limit", str(limit)]
         try:
-            subprocess.run(cmd, check=True)
-        except subprocess.CalledProcessError:
+            # Discovery talks to the Wayback Machine, which can hang for an hour: cap it.
+            subprocess.run(cmd, check=True, timeout=20 * 60 if refresh else None)
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
             if not refresh:
                 raise
             # Board discovery depends on the Wayback Machine / Common Crawl, which can be down.

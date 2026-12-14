@@ -45,8 +45,8 @@ jobs:
         run: |
           MODE="${{ github.event.inputs.ats_refresh }}"
           if [ -z "$MODE" ] || [ "$MODE" = "none" ]; then MODE=""; fi
-          # Every Monday: cheap discovery of boards created in the last 30 days.
-          if [ -z "$MODE" ] && [ "$(date -u +%u)" = "1" ]; then MODE="recent"; fi
+          # Every Sunday: cheap discovery of boards created in the last 30 days (capped at 20 min).
+          if [ -z "$MODE" ] && [ "$(date -u +%u)" = "7" ]; then MODE="recent"; fi
           echo "flag=${MODE:+--ats-refresh $MODE}" >> "$GITHUB_OUTPUT"
 
       - name: Hunt
