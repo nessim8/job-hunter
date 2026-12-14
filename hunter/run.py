@@ -175,13 +175,23 @@ def main() -> None:
         scored.append(j)
 
     def sort_key(j):
-        return (-j["score"], -j["location_priority"], not j["contract_friendly"], j.get("posted_at") or "")
+        return (-j["rank"], -j["location_priority"], j.get("posted_at") or "")
     scored.sort(key=sort_key)
 
     min_s, cand_s = profile["search"]["min_score"], profile["search"]["candidate_score"]
     fresh = [j for j in scored if args.include_seen or not j["seen_before"]]
-    short = [j for j in fresh if j["score"] >= min_s][: profile["search"]["shortlist_size"]]
-    cands = [j for j in fresh if cand_s <= j["score"] < min_s][:60]
+    # one role per company per day, so one big employer can't fill the list
+    picked, companies = [], set()
+    for j in fresh:
+        c = norm_company(j["company"])
+        if j["score"] >= cand_s and c not in companies:
+            picked.append(j); companies.add(c)
+    top = [j for j in picked if j["score"] >= min_s]
+    fill = [j for j in picked if j["score"] < min_s]
+    short = top[: profile["search"]["shortlist_size"]]
+    if len(short) < profile["search"]["shortlist_min"]:
+        short += fill[: profile["search"]["shortlist_min"] - len(short)]
+    cands = [j for j in picked if j not in short][:80]
 
     for j in short:
         seen[j["key"]] = {"first_shown": now.date().isoformat(), "company": j["company"], "title": j["title"]}
@@ -215,13 +225,13 @@ def write_markdown(short, cands, status, now) -> None:
     if not short:
         lines.append("_No new role at 7.5+ today._")
     else:
-        lines += ["| Score | Company | Role | Where | Contract-friendly | Posted | Flags | Link |",
+        lines += ["| Score | Company | Role | Where | Type | Posted | Flags | Link |",
                   "|---|---|---|---|---|---|---|---|"]
         for j in short:
             fl = (["company proposed before"] if j["company_proposed_before"] else []) + j["gates_flagged"]
             flags = "; ".join(fl)[:140].replace("|", "/") or "—"
             lines.append(f"| {j['score']} | {j['company']} | {j['title']} | {j['where']} | "
-                         f"{'yes' if j['contract_friendly'] else '—'} | {(j.get('posted_at') or '?')[:10]} | "
+                         f"{j['job_type']}{' (contract OK)' if j['contract_friendly'] and j['job_type'] != 'contract/freelance' else ''} | {(j.get('posted_at') or '?')[:10]} | "
                          f"{flags} | [open]({j['url']}) |")
         lines += ["", "Rubric lines:", ""]
         lines += [f"- **{j['company']} · {j['title']}**: {j['rubric']} (sources: {', '.join(j['sources'])})"

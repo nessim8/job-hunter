@@ -65,10 +65,25 @@ class Gates(unittest.TestCase):
         g = match.gate(job("Head of Growth", days=75), P)
         self.assertIn("Fresh", [x[0] for x in g if x[1] == "FAIL"])
 
-    def test_us_only_is_flag_not_fail(self):
+    def test_us_roles_dropped(self):
         g = match.gate(job("Head of Growth", "Remote, US only."), P)
-        self.assertIn("Work rule", [x[0] for x in g if x[1] == "FLAG"])
-        self.assertFalse([x for x in g if x[1] == "FAIL"])
+        self.assertTrue([x for x in g if x[1] == "FAIL"])
+        g = match.gate(job("Head of Marketing", "Build our brand.", location="San Francisco Bay Area", remote=True), P)
+        self.assertIn("Work rule", [x[0] for x in g if x[1] == "FAIL"])
+
+    def test_remote_europe_from_description(self):
+        j = job("Growth Lead", "This role is fully remote within Europe (CET +/- 2).", location="Remote", remote=True)
+        self.assertEqual(match.region(j)[0], "europe")
+        j = job("Growth Lead", "You can work from anywhere in the world.", location="Remote", remote=True)
+        self.assertEqual(match.region(j)[0], "world")
+        j = job("Growth Lead", "We are a remote team.", location="Remote", remote=True)
+        self.assertEqual(match.region(j)[0], "unknown")
+
+    def test_sales_leader_dropped(self):
+        d = ("We're hiring a Sales Leader. Lead and coach the sales team, own the quota and OTE, "
+             "close new deals with account executives.")
+        g = match.gate(job("GTM Lead, France", d, location="Paris"), P)
+        self.assertIn("Role type", [x[0] for x in g if x[1] == "FAIL"])
 
     def test_uk_right_to_work_fails(self):
         g = match.gate(job("Growth Lead", "You must have the right to work in the UK."), P)
@@ -86,8 +101,11 @@ class Score(unittest.TestCase):
     def test_priority_order(self):
         fr = match.location_priority(job("x", location="Lyon"), P)[0]
         it = match.location_priority(job("x", location="Rome, Italy"), P)[0]
-        rm = match.location_priority(job("x", location="Remote - EMEA", remote=True), P)[0]
-        self.assertTrue(fr > it > rm)
+        em = match.location_priority(job("x", location="Remote - EMEA", remote=True), P)[0]
+        ww = match.location_priority(job("x", location="Anywhere in the World", remote=True), P)[0]
+        ber = match.location_priority(job("x", location="Berlin"), P)[0]
+        us = match.location_priority(job("x", location="New York", remote=True), P)[0]
+        self.assertTrue(fr > em == it > ww >= ber > us)
 
     def test_failed_gate_zeroes_score(self):
         j = job("Head of Growth", UPSTREAM + " 10+ years of experience required.", location="Paris")

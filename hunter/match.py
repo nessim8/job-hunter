@@ -130,6 +130,17 @@ def gate(job: dict, p: dict) -> list[tuple[str, str, str]]:
         if m:
             out.append(("Authorization/Pay", "FAIL", _line(text, m)))
             break
+    sales = [m.group(0) for m in re.finditer(r"\bquota\b|\bOTE\b|on-target earnings|close (new )?deals|closing deals|"
+                       r"sales leader|lead,? (and )?coach(es)? (the )?sales|sales team|account executive|"
+                       r"\bAEs?\b|book of business|carry a (number|target)|revenue target", text, re.I)]
+    if len(set(s.lower() for s in sales)) >= 3:
+        out.append(("Role type", "FAIL", "sales role: " + ", ".join(sorted(set(sales))[:4])))
+    reg, where = region(job)
+    if reg == "elsewhere":
+        out.append(("Work rule", "FAIL", f"based outside Europe/MENA: {where}"))
+    elif reg == "unknown":
+        out.append(("Work rule", "FLAG", where))
+
     for phrase in g["flag_regions"]:
         m = re.search(re.escape(phrase), text, re.I)
         if m:
@@ -139,24 +150,74 @@ def gate(job: dict, p: dict) -> list[tuple[str, str, str]]:
 
 
 # ------------------------------------------------------------------ where
+_FR = r"france|paris|lyon|marseille|toulouse|bordeaux|lille|nantes|montpellier|nice|station f|[iî]le-de-france"
+_EU = (r"europe|european|emea|\beu\b|eea|united kingdom|\buk\b|england|london|ireland|dublin|germany|berlin|munich|"
+       r"hamburg|italy|italia|rome|roma|milan|spain|madrid|barcelona|portugal|lisbon|porto|netherlands|amsterdam|"
+       r"belgium|brussels|luxembourg|switzerland|zurich|geneva|austria|vienna|sweden|stockholm|denmark|copenhagen|"
+       r"norway|oslo|finland|helsinki|poland|warsaw|krakow|czech|prague|romania|bucharest|greece|athens|estonia|"
+       r"tallinn|latvia|lithuania|hungary|budapest|croatia|bulgaria|cyprus|malta|cet\b|cest|gmt\+1|utc\+1")
+_MENA = (r"mena|middle east|north africa|africa|tunisia|tunis|morocco|casablanca|egypt|cairo|algeria|uae|dubai|"
+         r"abu dhabi|saudi|riyadh|qatar|doha|kuwait|bahrain|oman|jordan|lebanon|nigeria|lagos|kenya|nairobi|"
+         r"senegal|dakar|ghana|south africa|cape town|johannesburg|turkey|istanbul|israel|tel aviv")
+_WORLD = r"worldwide|anywhere|global(ly)?\b|any location|all locations|work from anywhere|fully distributed"
+_ELSEWHERE = (r"united states|\busa\b|u\.s\.|\bus\b|\bus-|america|canada|toronto|vancouver|montreal|new york|"
+              r"\bnyc\b|san francisco|bay area|san mateo|palo alto|mountain view|seattle|boston|austin|chicago|"
+              r"los angeles|denver|miami|atlanta|dallas|houston|washington|california|texas|colorado|"
+              r"massachusetts|florida|georgia|illinois|montana|utah|arizona|oregon|virginia|carolina|ohio|"
+              r"pennsylvania|new jersey|latam|latin america|mexico|brazil|s[aã]o paulo|bogot[aá]|colombia|argentina|"
+              r"chile|peru|el salvador|india|bangalore|bengaluru|mumbai|delhi|hyderabad|pune|singapore|"
+              r"australia|sydney|melbourne|new zealand|japan|tokyo|korea|seoul|china|hong kong|taiwan|"
+              r"philippines|manila|indonesia|jakarta|vietnam|thailand|bangkok|malaysia|pakistan|apac|"
+              r"georgia|tbilisi|kazakhstan|kyrgyzstan|bishkek")
+_REMOTE_FROM = re.compile(r"(remote|work from|based (anywhere )?in|hire (in|from)|open to (candidates|applicants) (in|from)|"
+                          r"location)[^.\n]{0,60}\b(" + _EU + "|" + _MENA + "|" + _WORLD + r")", re.I)
+
+
+def region(job: dict) -> tuple[str, str]:
+    """Where the role can be done from: france / europe / mena / world / elsewhere / unknown."""
+    loc = job.get("location", "") or ""
+    desc = (job.get("description", "") or "")[:6000]
+    remote = bool(job.get("remote")) or bool(re.search(r"remote|anywhere|distributed", loc, re.I))
+    if re.search(_FR, loc, re.I):
+        return "france", "France"
+    if re.search(_WORLD, loc, re.I):
+        return "world", "Remote · anywhere"
+    if re.search(_MENA, loc, re.I):
+        return "mena", "MENA/Africa" + (" · remote" if remote else "")
+    if re.search(_EU, loc, re.I):
+        return "europe", ("Remote · Europe/EMEA" if remote else "Europe (on-site/hybrid): " + loc[:40])
+    if re.search(_ELSEWHERE, loc, re.I):
+        m = _REMOTE_FROM.search(desc)
+        if remote and m:  # e.g. "New York or remote in Europe"
+            return "europe", "Remote · " + m.group(0)[:50]
+        return "elsewhere", loc[:60]
+    # location empty or just "Remote": read the description
+    m = _REMOTE_FROM.search(desc)
+    if m:
+        hit = m.group(0).lower()
+        if re.search(_WORLD, hit):
+            return "world", "Remote · anywhere"
+        if re.search(_MENA, hit):
+            return "mena", "Remote · MENA/Africa"
+        return "europe", "Remote · Europe/EMEA"
+    if re.search(r"(remote|based)[^.\n]{0,40}\b(" + _ELSEWHERE + ")", desc, re.I):
+        return "elsewhere", "Remote, region outside Europe/MENA"
+    return "unknown", "Remote, region not stated" if remote else (loc[:60] or "Location not stated")
+
+
 def location_priority(job: dict, p: dict) -> tuple[int, str]:
-    """4 France, 3 Italy, 2 remote Europe/EMEA/Africa/worldwide, 1 relocation target, 0 other."""
-    loc = p["locations"]
-    where = f"{job.get('location', '')} {'remote' if job.get('remote') else ''}"
-    desc = job.get("description", "")[:4000]
-    if _has(where, loc["priority_france"]):
-        return 4, "France"
-    if _has(where, loc["priority_italy"]):
-        return 3, "Italy"
-    remote_hit = _has(where, loc["remote_ok"]) or (job.get("remote") and
-                                                  _has(desc, ["europe", "emea", "worldwide", "anywhere", "cet"]))
-    if remote_hit:
-        return 2, "Remote (" + ", ".join((_has(where, loc["remote_ok"]) or ["remote"])[:2]) + ")"
-    if _has(where, loc["relocation_targets"]):
-        return 1, "Relocation target"
-    if _has(desc, ["relocation package", "relocation support", "visa sponsorship", "we sponsor"]):
-        return 1, "Relocation offered"
-    return 0, "Other"
+    """4 France · 3 remote/based in Europe, EMEA, MENA · 2 remote anywhere · 1 region unclear · 0 elsewhere."""
+    reg, where = region(job)
+    if reg == "france":
+        return 4, where
+    if reg in ("europe", "mena"):
+        onsite_other = "on-site/hybrid" in where and not re.search(r"ital|rome|roma|milan", where, re.I)
+        return (2 if onsite_other else 3), where
+    if reg == "world":
+        return 2, where
+    if reg == "unknown":
+        return 1, where
+    return 0, where
 
 
 # ------------------------------------------------------------------ score
@@ -168,7 +229,7 @@ def score(job: dict, p: dict, tier: int) -> dict:
     flags = [x for x in gates if x[1] == "FLAG"]
 
     proof_hits = _has(text, p["proof"]["keywords"])
-    proof = 0 if not desc else min(3, round(len(proof_hits) / 3))
+    proof = 0 if not desc else min(3, round(len(proof_hits) / 4.5, 1))
     if not desc:  # no body to read: neutral middle, the skill reads the page later
         proof = 1.5
 
@@ -182,10 +243,19 @@ def score(job: dict, p: dict, tier: int) -> dict:
 
     prio, where = location_priority(job, p)
     work_rule_flag = any(f[0] == "Work rule" for f in flags)
-    work = 1 if prio >= 2 and not work_rule_flag else 0.5 if prio >= 1 else 0
+    work = 1 if prio >= 3 else 0.75 if prio == 2 else 0.5 if prio == 1 else 0
+    if work_rule_flag:
+        work = min(work, 0.5)
 
     total = round(tier + proof + scope + seniority + work, 1)
-    contract = bool(_has(f"{job.get('employment_type', '')} {text}", p["scope"]["contract"]))
+    etype = (job.get("employment_type") or "").lower()
+    contract = bool(re.search(r"contract|freelance|part[- ]time|temporary|interim|fractional", etype)
+                    or re.search(r"fractional|freelance|contractor|part[- ]time|\bcontract\b", job.get("title", ""), re.I)
+                    or re.search(r"(open to|as a|on a|via a|b2b) (freelance|contractor|contract|fractional|part[- ]time)|"
+                                 r"(freelance|contract|fractional|part[- ]time) (basis|role|position|engagement|contract)",
+                                 desc, re.I))
+    job_type = ("contract/freelance" if re.search(r"contract|freelance|fractional|interim|temporary", etype + " " + job.get("title", ""), re.I)
+                else "part-time" if "part" in etype else "full-time" if "full" in etype else "not stated")
     return {
         "score": 0 if fails else total,
         "rubric": f"Role {tier} · Proof {proof} · Scope {scope} · Seniority {seniority} · Work rule {work} = {total}/10",
@@ -196,5 +266,7 @@ def score(job: dict, p: dict, tier: int) -> dict:
         "location_priority": prio,
         "where": where,
         "contract_friendly": contract,
+        "job_type": job_type,
+        "rank": round((0 if fails else total) + {4: 0.6, 3: 0.3, 2: 0.15}.get(prio, 0), 2),
         "years_required": yrs,
     }

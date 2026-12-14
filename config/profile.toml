@@ -3,9 +3,10 @@
 
 [search]
 window_days = 60            # never show roles posted more than 60 days ago
-shortlist_size = 15         # roles written to SHORTLIST.md each run
+shortlist_size = 15         # at most 15 roles in SHORTLIST.md each run
+shortlist_min = 10          # always show at least 10, topping up with the best 6.5-7.4 roles (marked)
 min_score = 7.5             # the shortlist only keeps roles scoring this or more
-candidate_score = 6.0       # roles 6.0 to 7.4 go to candidates.json for Claude to review
+candidate_score = 6.5       # floor for top-ups and candidates.json
 
 # ------------------------------------------------------------------ IDENTIFY
 # A role enters matching only if its title hits one of these (case-insensitive regex).
@@ -45,17 +46,18 @@ fail_languages = ["german", "spanish", "italian", "portuguese", "dutch", "polish
                   "danish", "norwegian", "finnish", "czech", "turkish", "japanese", "korean",
                   "chinese", "mandarin", "hebrew", "russian", "greek", "romanian", "hungarian"]
 ok_languages = ["english", "french", "arabic"]
-# Remote roles restricted to these regions = FLAG (he still wants to see US/EU-restricted
-# remote roles that may take a contractor). Explicit right-to-work lines = FAIL.
-flag_regions = ["us only", "usa only", "united states only", "us-based", "must be based in the us",
-                "north america only", "canada only", "uk only", "eu only", "eu residents"]
-fail_lines = ["right to work in the uk", "must have the right to work in the uk",
+# Location: roles based outside Europe/MENA (US, Canada, LATAM, APAC) are dropped in code
+# (hunter/match.py region()). These lines are extra checks inside the description.
+flag_regions = ["uk only", "eu only", "eu residents", "must be based in the uk", "uk right to work"]
+fail_lines = ["us only", "usa only", "united states only", "must be based in the us",
+              "north america only", "right to work in the uk", "must have the right to work in the uk",
               "us citizenship", "security clearance", "must be a us citizen",
               "unpaid", "equity only", "equity-only", "no salary"]
 
 # ------------------------------------------------------------------ WHERE
-# Priority order: France, then Rome/Italy, then remote Europe/EMEA/Africa/worldwide,
-# then relocation targets. Higher = shown first when scores tie.
+# Priority (see hunter/match.py location_priority): France 4 · Europe/EMEA/MENA (remote or Italy) 3 ·
+# remote anywhere or on-site elsewhere in Europe 2 · region unclear 1 · US/APAC/LATAM dropped.
+# Contract, full-time, part-time: all accepted; type is only a tag.
 [locations]
 priority_france = ["france", "paris", "lyon", "marseille", "toulouse", "bordeaux", "lille",
                    "nantes", "montpellier", "nice", "station f", "île-de-france", "ile-de-france"]

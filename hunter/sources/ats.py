@@ -22,7 +22,7 @@ def run_engine(since_days: int, refresh: str | None = None, limit: int | None = 
     with tempfile.TemporaryDirectory() as tmp:
         out = Path(tmp) / "ats"
         cmd = [sys.executable, str(ENGINE), "--all", "--since", f"{since_days}d", "--no-db",
-               "--sort", "recent", "--out", str(out), "--concurrency", "16"]
+               "--sort", "recent", "--out", str(out), "--concurrency", "8"]
         if refresh == "full":
             cmd.append("--refresh-boards")
         elif refresh == "recent":
