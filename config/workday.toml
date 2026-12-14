@@ -1,0 +1,62 @@
+# Workday career sites to search (tenant URLs from meetshukla/JobSearch-MCP lists, MIT).
+# Add any company: name + its myworkdayjobs.com URL. Big companies with EMEA marketing teams.
+
+[[company]]
+name = "Salesforce"
+url = "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+
+[[company]]
+name = "CrowdStrike"
+url = "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers"
+
+[[company]]
+name = "Adobe"
+url = "https://adobe.wd5.myworkdayjobs.com/external_experienced"
+
+[[company]]
+name = "Zoom"
+url = "https://zoom.wd5.myworkdayjobs.com/Zoom"
+
+[[company]]
+name = "Mastercard"
+url = "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
+
+[[company]]
+name = "Visa"
+url = "https://visa.wd5.myworkdayjobs.com/Visa"
+
+[[company]]
+name = "Autodesk"
+url = "https://autodesk.wd1.myworkdayjobs.com/Ext"
+
+[[company]]
+name = "Workday"
+url = "https://workday.wd5.myworkdayjobs.com/Workday"
+
+[[company]]
+name = "Red Hat"
+url = "https://redhat.wd5.myworkdayjobs.com/jobs"
+
+[[company]]
+name = "PayPal"
+url = "https://paypal.wd1.myworkdayjobs.com/jobs"
+
+[[company]]
+name = "Snap"
+url = "https://snapchat.wd1.myworkdayjobs.com/snap"
+
+[[company]]
+name = "Expedia Group"
+url = "https://expedia.wd108.myworkdayjobs.com/search"
+
+[[company]]
+name = "Sprinklr"
+url = "https://sprinklr.wd1.myworkdayjobs.com/careers"
+
+[[company]]
+name = "Accenture"
+url = "https://accenture.wd103.myworkdayjobs.com/AccentureCareers"
+
+[[company]]
+name = "Philips"
+url = "https://philips.wd3.myworkdayjobs.com/jobs-and-careers"

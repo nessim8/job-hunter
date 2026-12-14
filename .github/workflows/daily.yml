@@ -1,0 +1,65 @@
+name: Daily job hunt
+
+on:
+  schedule:
+    - cron: "47 5 * * *"        # every day at 05:47 UTC = 06:47 Tunis
+  workflow_dispatch:
+    inputs:
+      ats_refresh:
+        description: "Rediscover company boards: none, recent (~4 min) or full (~26 min)"
+        default: "none"
+        type: choice
+        options: [none, recent, full]
+      skip:
+        description: "Sources to skip, comma-separated (e.g. ats,workday)"
+        default: ""
+  push:
+    branches: [main]
+    paths: ["hunter/**", "config/**", "vendor/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: job-hunt
+  cancel-in-progress: false
+
+jobs:
+  hunt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      JOB_SCRAPER_CONTACT: ${{ vars.JOB_SCRAPER_CONTACT }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Offline tests
+        run: python -m unittest discover tests
+
+      - name: Pick board discovery mode
+        id: mode
+        run: |
+          MODE="${{ github.event.inputs.ats_refresh }}"
+          if [ -z "$MODE" ] || [ "$MODE" = "none" ]; then MODE=""; fi
+          # First run ever: no cached board list yet, so discover every board once.
+          if [ ! -f vendor/job_boards/boards.json ]; then MODE="full"; fi
+          # Every Monday: cheap discovery of boards created in the last 30 days.
+          if [ -z "$MODE" ] && [ "$(date -u +%u)" = "1" ]; then MODE="recent"; fi
+          echo "flag=${MODE:+--ats-refresh $MODE}" >> "$GITHUB_OUTPUT"
+
+      - name: Hunt
+        run: python -m hunter.run ${{ steps.mode.outputs.flag }} --skip "${{ github.event.inputs.skip }}"
+
+      - name: Save results
+        run: |
+          git config user.name "job-hunter-bot"
+          git config user.email "job-hunter-bot@users.noreply.github.com"
+          git add SHORTLIST.md data/ vendor/job_boards/boards.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Shortlist $(date -u +%F)"
+          git pull --rebase -X ours origin main || true
+          git push

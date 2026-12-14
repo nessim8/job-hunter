@@ -1,0 +1,100 @@
+# Nessim's targeting profile. Edit this file, not the code.
+# Every rule here mirrors the job-hunter skill's REF scoring (gates + rubric /10).
+
+[search]
+window_days = 60            # never show roles posted more than 60 days ago
+shortlist_size = 15         # roles written to SHORTLIST.md each run
+min_score = 7.5             # the shortlist only keeps roles scoring this or more
+candidate_score = 6.0       # roles 6.0 to 7.4 go to candidates.json for Claude to review
+
+# ------------------------------------------------------------------ IDENTIFY
+# A role enters matching only if its title hits one of these (case-insensitive regex).
+[titles]
+lane_top = [                 # role match 3/3
+  "founding (growth|marketer|marketing|gtm)", "first marketing", "head of growth",
+  "growth lead", "lead,? growth", "growth operator", "fractional (growth|cmo|marketing)",
+  "head of (marketing|partnerships|gtm|go[- ]to[- ]market)", "gtm lead", "go[- ]to[- ]market lead",
+  "market expansion", "new markets?", "launch (marketing|lead|manager)", "country (manager|launch)",
+]
+lane_mid = [                 # role match 2/3
+  "growth market", "growth manager", "growth hacker", "growth specialist",
+  "partner(ship)?s? (manager|marketing|lead|growth)", "partner marketing", "affiliate",
+  "ecosystem", "community (lead|manager)", "demand gen", "acquisition (manager|lead)",
+  "lifecycle", "creator (partnerships|marketing)", "influencer (marketing|partnerships)",
+  "event marketing", "field marketing", "marketing lead", "gtm",
+]
+lane_low = [                 # role match 1/3
+  "marketing manager", "brand manager", "content (lead|manager|marketing)",
+  "product marketing", "marketing specialist", "marketing generalist",
+]
+# Deal-breaker role types: dropped even if the title also matches above.
+exclude = [
+  "\\bsdr\\b", "\\bbdr\\b", "sales development", "business development rep", "account executive",
+  "account manager", "revops", "revenue operations", "gtm engineer", "growth engineer",
+  "software", "developer", "data (scientist|engineer|analyst)", "designer", "\\bintern\\b",
+  "internship", "stagiaire", "alternance", "apprentice", "working student", "werkstudent",
+  "\\bvp\\b", "vice president", "chief", "director", "\\bcmo\\b(?!.*fractional)",
+  "recruit", "talent", "customer success", "support", "paid (search|social|media) (specialist|buyer)",
+  "seo specialist", "copywriter$",
+]
+
+# ------------------------------------------------------------------ GATES
+[gates]
+max_years = 6                # 7+ years = FAIL, 6 = FLAG
+fail_languages = ["german", "spanish", "italian", "portuguese", "dutch", "polish", "swedish",
+                  "danish", "norwegian", "finnish", "czech", "turkish", "japanese", "korean",
+                  "chinese", "mandarin", "hebrew", "russian", "greek", "romanian", "hungarian"]
+ok_languages = ["english", "french", "arabic"]
+# Remote roles restricted to these regions = FLAG (he still wants to see US/EU-restricted
+# remote roles that may take a contractor). Explicit right-to-work lines = FAIL.
+flag_regions = ["us only", "usa only", "united states only", "us-based", "must be based in the us",
+                "north america only", "canada only", "uk only", "eu only", "eu residents"]
+fail_lines = ["right to work in the uk", "must have the right to work in the uk",
+              "us citizenship", "security clearance", "must be a us citizen",
+              "unpaid", "equity only", "equity-only", "no salary"]
+
+# ------------------------------------------------------------------ WHERE
+# Priority order: France, then Rome/Italy, then remote Europe/EMEA/Africa/worldwide,
+# then relocation targets. Higher = shown first when scores tie.
+[locations]
+priority_france = ["france", "paris", "lyon", "marseille", "toulouse", "bordeaux", "lille",
+                   "nantes", "montpellier", "nice", "station f", "île-de-france", "ile-de-france"]
+priority_italy = ["rome", "roma", "italy", "italia", "milan", "milano"]
+remote_ok = ["worldwide", "anywhere", "global", "emea", "europe", "european", "africa", "mena",
+             "middle east", "north africa", "tunisia", "cet", "gmt+1", "utc+1", "remote"]
+relocation_targets = ["spain", "madrid", "barcelona", "portugal", "lisbon", "porto",
+                      "netherlands", "amsterdam", "belgium", "brussels", "luxembourg",
+                      "switzerland", "geneva", "germany", "berlin", "ireland", "dublin", "london",
+                      "united kingdom"]
+
+# ------------------------------------------------------------------ PROOF
+# Words that show the JD asks for what he has proven. 3 points scale with hits.
+[proof]
+keywords = [
+  "partnership", "partner program", "affiliate", "referral", "reseller", "channel partner",
+  "go-to-market", "gtm", "market expansion", "new market", "international", "launch",
+  "lead generation", "outbound", "pipeline", "demand", "events", "webinar", "community",
+  "content", "brand", "positioning", "messaging", "b2b saas", "saas", "startup",
+  "experiment", "from scratch", "from zero", "0 to 1", "zero to one", "first marketer",
+  "africa", "mena", "emerging markets", "francophone", "french", "creator", "influencer",
+  "ecosystem", "vc", "accelerator", "founder", "ai", "automation", "agents", "clay", "hubspot",
+]
+
+[scope]
+strong = ["founding", "first marketing hire", "first marketer", "from scratch", "from zero",
+          "0 to 1", "0→1", "zero to one", "build the function", "build our marketing",
+          "own the", "end-to-end", "end to end", "pre-seed", "seed", "series a", "early-stage",
+          "early stage", "yc", "y combinator", "station f", "small team"]
+contract = ["contract", "contractor", "freelance", "fractional", "part-time", "part time",
+            "temporary", "interim", "mission", "freelancer", "b2b contract", "consultant"]
+
+# ------------------------------------------------------------------ OTHER SOURCES
+[jseek]
+queries = ["growth marketing", "head of growth", "founding marketer", "partnerships manager",
+           "partner marketing", "marketing manager", "go to market"]
+# Exact Job Seek slugs (checked with its resolve_slugs tool on 2026-12-14).
+locations = ["paris-ile-de-france-region-france", "france", "rome-lazio-italy", "italy"]
+
+[workday]
+queries = ["growth marketing", "partnerships", "partner marketing", "market expansion",
+           "marketing manager"]
