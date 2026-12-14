@@ -40,7 +40,7 @@ def parts(url: str) -> tuple[str, str, str]:
     return u.hostname, tenant, segs[0]
 
 
-def fetch_company(name: str, url: str, queries: list[str], pages: int = 3) -> list[dict]:
+def fetch_company(name: str, url: str, queries: list[str], pages: int = 2) -> list[dict]:
     host, tenant, site = parts(url)
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     seen: dict[str, dict] = {}

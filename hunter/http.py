@@ -13,7 +13,7 @@ UA = "job-hunter/1.0 (+https://github.com/nessim8/job-hunter)" + (f" {CONTACT}" 
 
 
 def _request(url: str, data: bytes | None = None, headers: dict | None = None,
-             timeout: int = 30, retries: int = 3) -> bytes:
+             timeout: int = 25, retries: int = 2) -> bytes:
     hdrs = {"User-Agent": UA, "Accept": "*/*"}
     hdrs.update(headers or {})
     last: Exception | None = None
@@ -31,8 +31,10 @@ def _request(url: str, data: bytes | None = None, headers: dict | None = None,
             if e.code in (400, 401, 403, 404, 410):
                 raise
             if e.code == 429:
+                if attempt >= 1:   # rate-limited twice: give up fast, the caller moves on
+                    raise
                 wait = e.headers.get("Retry-After", "")
-                time.sleep(min(60, int(wait)) if wait.isdigit() else 15 * (attempt + 1))
+                time.sleep(min(20, int(wait)) if wait.isdigit() else 8)
                 continue
             time.sleep(2 * (attempt + 1))
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:

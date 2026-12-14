@@ -60,13 +60,11 @@ def collect(profile: dict, skip: set[str], ats_refresh: str | None, ats_limit: i
             print(f"[{name}] FAILED: {e}")
             return []
 
-    for name, fn in feeds.READERS.items():
-        if name not in skip:
-            jobs += record(name, fn)
+    tasks = {name: fn for name, fn in feeds.READERS.items() if name not in skip}
 
     if "jseek" not in skip:
         js = profile["jseek"]
-        jobs += record("jseek", lambda: jseek.run(js["queries"], js["locations"]))
+        tasks["jseek"] = lambda: jseek.run(js["queries"], js["locations"])
 
     if "workday" not in skip:
         with open(ROOT / "config" / "workday.toml", "rb") as f:
@@ -74,21 +72,29 @@ def collect(profile: dict, skip: set[str], ats_refresh: str | None, ats_limit: i
         q = profile["workday"]["queries"]
 
         def wd():
-            out = []
+            out, limited = [], 0
             for c in companies:
                 try:
                     out += workday.fetch_company(c["name"], c["url"], q)
                 except Exception as e:
                     print(f"  workday {c['name']}: {e}")
+                    limited += "429" in str(e)
+                    if limited >= 3:
+                        print("  workday: rate-limited 3 times, stopping for today")
+                        break
             return out
-        jobs += record("workday", wd)
+        tasks["workday"] = wd
 
     if "ats" not in skip:
         def run_ats():
             rows = ats.run_engine(profile["search"]["window_days"], refresh=ats_refresh, limit=ats_limit)
             return [ats.to_job(r) for r in rows]
-        jobs += record("ats (ashby/greenhouse/lever)", run_ats)
+        tasks["ats (ashby/greenhouse/lever)"] = run_ats
 
+    with ThreadPoolExecutor(max_workers=len(tasks) or 1) as ex:
+        futures = {name: ex.submit(record, name, fn) for name, fn in tasks.items()}
+        for name, fut in futures.items():
+            jobs += fut.result()
     return jobs, status
 
 

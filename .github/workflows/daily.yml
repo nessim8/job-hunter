@@ -27,9 +27,10 @@ concurrency:
 jobs:
   hunt:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 60
     env:
       JOB_SCRAPER_CONTACT: ${{ vars.JOB_SCRAPER_CONTACT }}
+      PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v4
 

@@ -33,15 +33,18 @@ def search(q: str, loc: str = "", wm: str = "", etype: str = "", locale: str = "
 
 def run(queries: list[str], locations: list[str], remote: bool = True) -> list[dict]:
     jobs: list[dict] = []
-    for q in queries:
-        for loc in locations:
-            try:
-                jobs += search(q, loc=loc)
-            except Exception as e:
-                print(f"  jseek {q!r} @ {loc}: {e}")
-        if remote:
-            try:
-                jobs += search(q, wm="remote")
-            except Exception as e:
-                print(f"  jseek {q!r} remote: {e}")
+    calls = [(q, loc, "") for q in queries for loc in locations]
+    if remote:
+        calls += [(q, "", "remote") for q in queries]
+    limited = 0
+    for q, loc, wm in calls:
+        try:
+            jobs += search(q, loc=loc, wm=wm)
+        except Exception as e:
+            print(f"  jseek {q!r} {loc or wm}: {e}")
+            if "429" in str(e):
+                limited += 1
+                if limited >= 3:
+                    print("  jseek: rate-limited 3 times, stopping for today")
+                    break
     return jobs
