@@ -1,43 +1,43 @@
-# Shortlist · 2026-12-14
+# Shortlist · 2026-12-16
 
-**Sources searched:** himalayas (100), workingnomads (38), remotive (36), jobscollider (100), remoteok (100), hn (197), arbeitnow (1500), jobicy (400), weworkremotely (557), workday (125), jseek (171), ats (ashby/greenhouse/lever) (84459)
+**Sources searched:** workingnomads (40), himalayas (100), jobscollider (100), remotive (33), remoteok (100), arbeitnow (1500), hn (202), jobicy (400), weworkremotely (552), workday (123), jseek (166), ats (ashby/greenhouse/lever) (84241)
 
-87783 jobs collected → 2030 in Nessim's lane → 15 at 7.5+ (new only) · 80 candidates at 6–7.4
+87557 jobs collected → 2033 in Nessim's lane → 15 at 7.5+ (new only) · 80 candidates at 6–7.4
 
 | Score | Company | Role | Where | Type | Posted | Flags | Link |
 |---|---|---|---|---|---|---|---|
-| 9 | lemlist | GTM Experience Manager (Field & Event Marketing) | France | full-time | 2026-11-12 | company proposed before | [open](https://jobs.ashbyhq.com/lemlist/f77346af-f176-4437-97d2-ca805c33a298) |
-| 9.2 | clera | Founding GTM | Europe (on-site/hybrid): Munich | full-time | 2026-12-12 | — | [open](https://jobs.ashbyhq.com/Clera/12d98089-d262-423c-ae79-5aa5c83e4ce6) |
-| 8.9 | postscript | Head of Growth | Remote · anywhere | not stated | 2026-10-30 | — | [open](https://job-boards.greenhouse.io/postscript/jobs/8925430002) |
-| 8.7 | nexos-ai | GTM Generalist / Field Marketer | Senior | Remote · Europe/EMEA | full-time | 2026-11-26 | — | [open](https://jobs.ashbyhq.com/nexos-ai/8c8fa932-270a-4357-830e-a660de3500c4) |
-| 8.7 | n8n | Partner Manager OEM | Remote · Europe/EMEA | full-time | 2026-12-10 | company proposed before | [open](https://jobs.ashbyhq.com/n8n/adfc669a-07a2-4387-8b55-828550301efe) |
-| 8.8 | A11  | Founding GTM Associate (m/f/d) | Europe (on-site/hybrid): Berlin | not stated | 2026-11-19 | — | [open](https://job-boards.greenhouse.io/projectaservicesgmbhcokg/jobs/8951106002) |
-| 8.6 | adaption | Founding Growth Marketer | Remote · locations around the world, including London | full-time | 2026-11-10 | — | [open](https://jobs.ashbyhq.com/adaption/6ae32c06-95d6-45fe-8bd0-5c3040d7c5d4) |
-| 8.9 | adapty-io | GTM Lead, US | Remote, region not stated | full-time | 2026-12-04 | Work rule: Remote, region not stated | [open](https://jobs.ashbyhq.com/adapty-io/24b49583-8f1f-44b9-885f-7d89039e6a87) |
-| 8.6 | Feedzai | Head of GTM OS & Regional Business Partner | Europe (on-site/hybrid): Berlin, Berlin, Germany | not stated | 2026-11-24 | — | [open](https://careers.feedzai.com/job_description?gh_jid=8414412) |
-| 8.0 | Electra | Head of Growth Marketing | France | not stated | ? | Fresh: no posted date on the source | [open](https://jseek.co/en/company/electra?show=ac5bcc0c-7b3f-471e-b424-04cca4fbe71f) |
-| 8.0 | The Flex | Founding Growth Marketer | France | not stated | ? | Fresh: no posted date on the source | [open](https://jseek.co/en/company/the-flex?show=3e4bb5a3-d974-444e-9814-732e187fbc84) |
-| 8 | Apaleo | Field Marketing Manager - France (f/m/d) | France | not stated | 2026-12-04 | — | [open](https://job-boards.greenhouse.io/apaleo/jobs/8225232003) |
-| 7.9 | Mirakl | Business Development & Demand Generation Specialist | France | not stated | 2026-10-26 | — | [open](https://job-boards.greenhouse.io/mirakl/jobs/6234338004) |
-| 8.2 | cuspai | Ecosystem Manager, AI Materials Foundry | Remote · based in our London | full-time | 2026-10-19 | — | [open](https://jobs.ashbyhq.com/cuspai/d4a02fb9-ac9c-44ce-997f-b99723a2d743) |
-| 8.2 | lottie | Partnerships Manager | Remote · Europe/EMEA | full-time | 2026-11-18 | — | [open](https://jobs.ashbyhq.com/lottie/80a3e2f7-0a48-41ab-9866-04f9520baed6) |
+| 9 | lemlist | Claap Founding partnerships Manager | Remote · Europe/EMEA | full-time | 2026-11-25 | company proposed before | [open](https://jobs.ashbyhq.com/lemlist/23991f15-84a5-4085-b3f0-3710fc713048) |
+| 8.8 | clera | Founding GTM & Operations | Europe (on-site/hybrid): Munich | full-time | 2026-12-14 | — | [open](https://jobs.ashbyhq.com/Clera/08003280-0301-4506-8305-1d5c4035cab2) |
+| 8.8 | Reacher | Partnerships Manager (London) | Europe (on-site/hybrid): London | full-time | 2026-12-15 | — | [open](https://www.arbeitnow.co.uk/jobs/companies/reacher/partnerships-manager-london-114951) |
+| 8 | Ivalua | Sr Product Marketing Manager | France | not stated | 2026-11-20 | — | [open](https://boards.greenhouse.io/ivalua/jobs/8398770?gh_jid=8398770) |
+| 8.4 | MongoDB | Startup and Venture Marketing Lead (EMEA) | Europe (on-site/hybrid): Dublin, Ireland; Great Britain; Ireland; | not stated | 2026-11-11 | — | [open](https://www.mongodb.com/careers/job/?gh_jid=8367108) |
+| 8.5 | Roo | Senior Growth Marketing Manager (B2B - Hospitals) | Remote, region not stated | not stated | 2026-10-21 | Work rule: Remote, region not stated | [open](https://job-boards.greenhouse.io/roo/jobs/5453583008) |
+| 7.8 | prelude | Partnerships Manager | France | full-time | 2026-12-10 | company proposed before | [open](https://jobs.ashbyhq.com/prelude/e41985a2-121c-4fea-914f-60fa700182a6) |
+| 8.2 | Goodnotes | Senior Growth Marketer, 0-to-1 (12-months Fixed-Term Contract – Renewable) | Europe (on-site/hybrid): London (UK) | contract/freelance | 2026-10-20 | — | [open](https://job-boards.greenhouse.io/goodnotes/jobs/6229304004) |
+| 8.2 | camunda | Senior Field Marketing Activation Manager - EMEA | Remote · anywhere | full-time | 2026-11-23 | — | [open](https://jobs.ashbyhq.com/camunda/df419aaa-7c7b-45a2-a23b-eb3b42034588) |
+| 8.2 | Lighthouse | Senior Indie Growth Marketing Manager | Europe (on-site/hybrid): Barcelona, Spain | not stated | 2026-12-15 | — | [open](https://job-boards.eu.greenhouse.io/lighthouse/jobs/5075551101) |
+| 8.0 | docplanner | AI Project Manager (Growth Marketing) | Remote · Europe/EMEA | full-time | 2026-10-20 | — | [open](https://jobs.ashbyhq.com/docplanner/090822a8-aa5a-434f-9cd2-15b7d893486d) |
+| 8.0 | heidihealth.com.au | GTM (DACH) | Remote · Europe/EMEA | full-time | 2026-11-09 | — | [open](https://jobs.ashbyhq.com/heidihealth.com.au/de693765-56a1-41fe-8b14-c4f3f2922090) |
+| 8.0 | preply | Influencer Marketing Manager | Remote · Europe/EMEA | full-time | 2026-11-23 | — | [open](https://jobs.ashbyhq.com/preply/dce6d834-df96-4b64-85b5-6ed7108f4ade) |
+| 8.0 | n8n | Partner Manager MEA & APAC | Remote · Europe/EMEA | full-time | 2026-11-26 | company proposed before | [open](https://jobs.ashbyhq.com/n8n/b3472914-32af-40d7-8775-251c06a6d794) |
+| 8.0 | amplitude | Regional Marketing Lead - UKI | Remote · Europe/EMEA | full-time | 2026-12-11 | — | [open](https://jobs.ashbyhq.com/amplitude/7320d3e1-4c53-4420-b162-7080c5854150) |
 
 Rubric lines:
 
-- **lemlist · GTM Experience Manager (Field & Event Marketing)**: Role 2 · Proof 3 · Scope 2 · Seniority 1 · Work rule 1 = 9/10 (sources: ATS/ashby)
-- **clera · Founding GTM**: Role 3 · Proof 2.4 · Scope 2 · Seniority 1 · Work rule 0.75 = 9.2/10 (sources: ATS/ashby)
-- **postscript · Head of Growth**: Role 3 · Proof 2.2 · Scope 2 · Seniority 1 · Work rule 0.75 = 8.9/10 (sources: ATS/greenhouse, We Work Remotely)
-- **nexos-ai · GTM Generalist / Field Marketer | Senior**: Role 2 · Proof 2.7 · Scope 2 · Seniority 1 · Work rule 1 = 8.7/10 (sources: ATS/ashby)
-- **n8n · Partner Manager OEM**: Role 2 · Proof 2.7 · Scope 2 · Seniority 1 · Work rule 1 = 8.7/10 (sources: ATS/ashby, Arbeitnow)
-- **A11  · Founding GTM Associate (m/f/d)**: Role 3 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 0.75 = 8.8/10 (sources: ATS/greenhouse)
-- **adaption · Founding Growth Marketer**: Role 3 · Proof 1.6 · Scope 2 · Seniority 1 · Work rule 1 = 8.6/10 (sources: ATS/ashby)
-- **adapty-io · GTM Lead, US**: Role 3 · Proof 2.4 · Scope 2 · Seniority 1 · Work rule 0.5 = 8.9/10 (sources: ATS/ashby)
-- **Feedzai · Head of GTM OS & Regional Business Partner**: Role 3 · Proof 1.8 · Scope 2 · Seniority 1 · Work rule 0.75 = 8.6/10 (sources: ATS/greenhouse)
-- **Electra · Head of Growth Marketing**: Role 3 · Proof 1.5 · Scope 1.5 · Seniority 1 · Work rule 1 = 8.0/10 (sources: Job Seek)
-- **The Flex · Founding Growth Marketer**: Role 3 · Proof 1.5 · Scope 1.5 · Seniority 1 · Work rule 1 = 8.0/10 (sources: Job Seek)
-- **Apaleo · Field Marketing Manager - France (f/m/d)**: Role 2 · Proof 3 · Scope 1 · Seniority 1 · Work rule 1 = 8/10 (sources: ATS/greenhouse)
-- **Mirakl · Business Development & Demand Generation Specialist**: Role 2 · Proof 2.9 · Scope 1 · Seniority 1 · Work rule 1 = 7.9/10 (sources: ATS/greenhouse)
-- **cuspai · Ecosystem Manager, AI Materials Foundry**: Role 2 · Proof 2.2 · Scope 2 · Seniority 1 · Work rule 1 = 8.2/10 (sources: ATS/ashby)
-- **lottie · Partnerships Manager**: Role 2 · Proof 2.2 · Scope 2 · Seniority 1 · Work rule 1 = 8.2/10 (sources: ATS/ashby)
+- **lemlist · Claap Founding partnerships Manager**: Role 2 · Proof 3 · Scope 2 · Seniority 1 · Work rule 1 = 9/10 (sources: ATS/ashby)
+- **clera · Founding GTM & Operations**: Role 3 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 0.75 = 8.8/10 (sources: ATS/ashby)
+- **Reacher · Partnerships Manager (London)**: Role 2 · Proof 3 · Scope 2 · Seniority 1 · Work rule 0.75 = 8.8/10 (sources: Arbeitnow)
+- **Ivalua · Sr Product Marketing Manager**: Role 1 · Proof 3 · Scope 2 · Seniority 1 · Work rule 1 = 8/10 (sources: ATS/greenhouse)
+- **MongoDB · Startup and Venture Marketing Lead (EMEA)**: Role 2 · Proof 2.7 · Scope 2 · Seniority 1 · Work rule 0.75 = 8.4/10 (sources: ATS/greenhouse)
+- **Roo · Senior Growth Marketing Manager (B2B - Hospitals)**: Role 2 · Proof 3 · Scope 2 · Seniority 1 · Work rule 0.5 = 8.5/10 (sources: ATS/greenhouse)
+- **prelude · Partnerships Manager**: Role 2 · Proof 1.8 · Scope 2 · Seniority 1 · Work rule 1 = 7.8/10 (sources: ATS/ashby, Job Seek)
+- **Goodnotes · Senior Growth Marketer, 0-to-1 (12-months Fixed-Term Contract – Renewable)**: Role 2 · Proof 2.4 · Scope 2 · Seniority 1 · Work rule 0.75 = 8.2/10 (sources: ATS/greenhouse)
+- **camunda · Senior Field Marketing Activation Manager - EMEA**: Role 2 · Proof 2.4 · Scope 2 · Seniority 1 · Work rule 0.75 = 8.2/10 (sources: ATS/ashby)
+- **Lighthouse · Senior Indie Growth Marketing Manager**: Role 2 · Proof 2.4 · Scope 2 · Seniority 1 · Work rule 0.75 = 8.2/10 (sources: ATS/greenhouse)
+- **docplanner · AI Project Manager (Growth Marketing)**: Role 2 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 1 = 8.0/10 (sources: ATS/ashby)
+- **heidihealth.com.au · GTM (DACH)**: Role 2 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 1 = 8.0/10 (sources: ATS/ashby)
+- **preply · Influencer Marketing Manager**: Role 2 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 1 = 8.0/10 (sources: ATS/ashby)
+- **n8n · Partner Manager MEA & APAC**: Role 2 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 1 = 8.0/10 (sources: ATS/ashby)
+- **amplitude · Regional Marketing Lead - UKI**: Role 2 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 1 = 8.0/10 (sources: ATS/ashby)
 
 _Pre-scores from text. The job-hunter skill reads each role in full and confirms the score before anything is proposed._
