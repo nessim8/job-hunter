@@ -1,45 +1,43 @@
-# Shortlist · 2026-12-17
+# Shortlist · 2026-12-18
 
-**Sources searched:** himalayas (100), jobscollider (100), remotive (36), remoteok (100), workingnomads (43), hn (205), arbeitnow (1500), jobicy (400), weworkremotely (520), workday (120), jseek (164), ats (ashby/greenhouse/lever) (85518)
+**Sources searched:** himalayas (100), workingnomads (43), remotive (39), jobscollider (100), remoteok (100), hn (204), arbeitnow (1500), jobicy (400), weworkremotely (508), workday (118), jseek (153), ats (ashby/greenhouse/lever) (85127)
 
-88806 jobs collected → 2055 in Nessim's lane → 15 at 7.5+ (new only) · 80 candidates at 6–7.4
+88392 jobs collected → 2062 in Nessim's lane → 15 at 7.5+ (new only) · 80 candidates at 6–7.4
 
 | Score | Company | Role | Where | Type | Posted | Flags | Link |
 |---|---|---|---|---|---|---|---|
-| 8.7 | Mozilla | Field Marketing Manager, Firefox Enterprise | Remote · Europe/EMEA | not stated | 2026-11-12 | Language: …ns from IT or security practitioners. French native, fluent in English; German language skills preferred. Experience across… | [open](https://job-boards.greenhouse.io/mozilla/jobs/8360433) |
-| 8.8 | Light Inc | Growth Marketing Manager | Europe (on-site/hybrid): London | full-time | 2026-12-17 | — | [open](https://www.arbeitnow.co.uk/jobs/companies/light-inc/growth-marketing-manager-london-194597) |
-| 8.5 | maxima | Head of Enterprise Demand Generation | Remote, region not stated | full-time | 2026-12-16 | Work rule: Remote, region not stated | [open](https://jobs.ashbyhq.com/Maxima/579373ad-a9f4-4d03-b38f-94d86bf09988) |
-| 8.0 | n8n | Head of Field & Partner Marketing (Remote East Coast / Central) | Remote · Europe/EMEA | full-time | 2026-12-02 | company proposed before | [open](https://jobs.ashbyhq.com/n8n/421bf1be-60d2-4ba5-bff7-0fa48a3d9161) |
-| 7.7 | rillet | Strategic Partnerships Lead - UK | Remote · Europe/EMEA | full-time | 2026-11-09 | Years: asks 6 years | [open](https://jobs.ashbyhq.com/rillet/3533eaa8-56d1-4df8-973e-4745fe1dcce0) |
-| 7.7 | cosuno | Senior CRM & Lifecycle Manager | Remote · Europe/EMEA | full-time | 2026-11-24 | Language: …rs, Product, Sales and Customer Success.
-
- - Fluent English: German is a strong plus, as is experience with Acti… | [open](https://jobs.ashbyhq.com/cosuno/5a2b4a65-6be5-408c-90a1-e441b70eb24c) |
-| 7.7 | sosafe | Senior Product Marketing Manager, AI Native Product - London | Remote · Europe/EMEA | full-time | 2026-12-08 | — | [open](https://jobs.ashbyhq.com/sosafe/694c0bc8-e17b-4cda-90e4-1284acb459db) |
-| 7.7 | docplanner | AI Native Growth Marketer, Noa Notes (PLG) | Remote · Europe/EMEA | full-time | 2026-12-10 | — | [open](https://jobs.ashbyhq.com/docplanner/1b893107-cfd0-4f95-93b5-d7236221dfd5) |
-| 7.7 | noto | Marketing Manager | Remote · work from anywhere | full-time | 2026-12-11 | — | [open](https://jobs.ashbyhq.com/noto/e59e8395-3f5a-4736-8ead-3750cfcc9bdc) |
-| 7.8 | oyster | Lead Partner Marketing Manager | Remote · anywhere | full-time | 2026-10-22 | — | [open](https://jobs.ashbyhq.com/oyster/0d6fef86-5e4b-4bca-aff7-8dd7ae2e0519) |
-| 7.8 | Modulr | Senior Demand Generation Manager | Europe (on-site/hybrid): London | not stated | 2026-11-10 | — | [open](https://boards.greenhouse.io/modulrfinance/jobs/8936216002?gh_jid=8936216002) |
-| 7.8 | SentinelOne | Partner Marketing Manager, MSSP EMEA | Europe (on-site/hybrid): United Kingdom | not stated | 2026-11-23 | — | [open](https://www.sentinelone.com/jobs/?gh_jid=8159402003) |
-| 7.8 | littlepay | Head of Partnerships | Europe (on-site/hybrid): London, United Kingdom | not stated | 2026-12-08 | — | [open](https://job-boards.eu.greenhouse.io/littlepay/jobs/5044265101) |
-| 7.6 | notabene | GTM Partnerships Lead | Remote · based in the United States (Eastern Time Zone) or  | full-time | 2026-10-22 | — | [open](https://jobs.ashbyhq.com/notabene/a16515aa-ac62-4fc5-9fa2-8836c24ca4aa) |
-| 7.6 | allica-bank | Senior Growth Marketing Executive | Remote · Europe/EMEA | full-time | 2026-11-25 | — | [open](https://jobs.ashbyhq.com/allica-bank/9ada8d92-c979-454d-8680-139043f002bc) |
+| 8.9 | garden3d | Head of Marketing & Communications | Remote · anywhere | full-time | 2026-12-17 | — | [open](https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1) |
+| 8.2 | Monday.com | Partner Growth Manager | France | full-time | 2026-12-17 | — | [open](https://www.arbeitnow.fr/jobs/companies/mondaycom/partner-growth-manager-paris-90568) |
+| 8.6 | ramp | Country Launcher | Europe (on-site/hybrid): London, UK | full-time | 2026-12-17 | — | [open](https://jobs.ashbyhq.com/ramp/ddceca80-3bf8-42c0-84ca-39d5ad09f736) |
+| 8.5 | DISCO | Head of Go-To-Market DISCO Unified Litigation Solution - US Remote | Remote, region not stated | not stated | 2026-12-15 | Work rule: Remote, region not stated | [open](https://www.csdisco.com/careers-listing?gh_jid=8986247002) |
+| 8.0 | vitalize | Field Marketing & Community Lead | Remote · anywhere | full-time | 2026-12-17 | — | [open](https://jobs.ashbyhq.com/vitalize/e6113f11-0ffd-446d-b2ac-6e133bb0ebda) |
+| 7.7 | sosafe | Senior Product Marketing Manager, AI-Native Product - Barcelona | Remote · Europe/EMEA | full-time | 2026-12-08 | — | [open](https://jobs.ashbyhq.com/sosafe/f6047def-d3a5-4426-83c3-9746983b64ba) |
+| 7.6 | warp | Channel Partner Manager, Accounting | Remote · locations include Spain | full-time | 2026-12-09 | — | [open](https://jobs.ashbyhq.com/warp/73b7a177-5f06-4b67-8bdc-ce3e10403f19) |
+| 7.6 | elevenlabs | Hyperscaler & Systems Integrator Partner Manager (North America) | Remote · Europe/EMEA | full-time | 2026-12-11 | — | [open](https://jobs.ashbyhq.com/ElevenLabs/27e92957-374f-409a-b787-166b10e0f042) |
+| 7.5 | synthesia | Senior Lifecycle Manager | Remote · Europe/EMEA | full-time | 2026-11-04 | Years: asks 6 years | [open](https://jobs.ashbyhq.com/synthesia/8b61e1bc-0125-4ccb-8952-3710e60b2f42) |
+| 7.5 | ZoomInfo Technologies LLC | Demand Generation Content Producer | Europe (on-site/hybrid): London, United Kingdom | not stated | 2026-11-23 | — | [open](https://www.zoominfo.com/careers?gh_jid=8948633002) |
+| 7.5 | datasnipper | Senior Growth Marketer, Web & Experimentation | Europe (on-site/hybrid): Amsterdam | full-time | 2026-11-23 | — | [open](https://jobs.ashbyhq.com/datasnipper/77ca34ab-afb2-40cd-8915-5f689564da3c) |
+| 7.5 | ajax | Country Manager - France (relocation) | Europe (on-site/hybrid): Brussels | full-time | 2026-11-30 | — | [open](https://jobs.lever.co/ajax/2664409a-a01a-4976-b117-d92100696026) |
+| 7.5 | sona | Senior Demand Generation Manager | Europe (on-site/hybrid): London | full-time | 2026-12-03 | — | [open](https://jobs.ashbyhq.com/Sona/4a3f6d5f-78a6-464c-9496-3d63bea31b94) |
+| 7.5 | legora | Senior GTM Manager | Europe (on-site/hybrid): Dublin | full-time | 2026-12-08 | — | [open](https://jobs.ashbyhq.com/legora/75c5b53f-31d9-418e-8f0f-5f772cb3e332) |
+| 7.5 | Convera | Partner Marketing Manager | Europe (on-site/hybrid): Work From Home - UK | not stated | 2026-12-17 | — | [open](https://job-boards.eu.greenhouse.io/convera/jobs/5058997101) |
 
 Rubric lines:
 
-- **Mozilla · Field Marketing Manager, Firefox Enterprise**: Role 2 · Proof 2.7 · Scope 2 · Seniority 1 · Work rule 1 = 8.7/10 (sources: ATS/greenhouse)
-- **Light Inc · Growth Marketing Manager**: Role 2 · Proof 3 · Scope 2 · Seniority 1 · Work rule 0.75 = 8.8/10 (sources: Arbeitnow)
-- **maxima · Head of Enterprise Demand Generation**: Role 2 · Proof 3 · Scope 2 · Seniority 1 · Work rule 0.5 = 8.5/10 (sources: ATS/ashby)
-- **n8n · Head of Field & Partner Marketing (Remote East Coast / Central)**: Role 2 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 1 = 8.0/10 (sources: ATS/ashby)
-- **rillet · Strategic Partnerships Lead - UK**: Role 2 · Proof 2.2 · Scope 2 · Seniority 0.5 · Work rule 1 = 7.7/10 (sources: ATS/ashby)
-- **cosuno · Senior CRM & Lifecycle Manager**: Role 2 · Proof 2.7 · Scope 1 · Seniority 1 · Work rule 1 = 7.7/10 (sources: ATS/ashby)
-- **sosafe · Senior Product Marketing Manager, AI Native Product - London**: Role 1 · Proof 2.7 · Scope 2 · Seniority 1 · Work rule 1 = 7.7/10 (sources: ATS/ashby)
-- **docplanner · AI Native Growth Marketer, Noa Notes (PLG)**: Role 2 · Proof 2.7 · Scope 1 · Seniority 1 · Work rule 1 = 7.7/10 (sources: ATS/ashby)
-- **noto · Marketing Manager**: Role 1 · Proof 2.7 · Scope 2 · Seniority 1 · Work rule 1 = 7.7/10 (sources: ATS/ashby)
-- **oyster · Lead Partner Marketing Manager**: Role 2 · Proof 3 · Scope 1 · Seniority 1 · Work rule 0.75 = 7.8/10 (sources: ATS/ashby)
-- **Modulr · Senior Demand Generation Manager**: Role 2 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 0.75 = 7.8/10 (sources: ATS/greenhouse)
-- **SentinelOne · Partner Marketing Manager, MSSP EMEA**: Role 2 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 0.75 = 7.8/10 (sources: ATS/greenhouse)
-- **littlepay · Head of Partnerships**: Role 3 · Proof 1.5 · Scope 1.5 · Seniority 1 · Work rule 0.75 = 7.8/10 (sources: ATS/greenhouse)
-- **notabene · GTM Partnerships Lead**: Role 2 · Proof 1.6 · Scope 2 · Seniority 1 · Work rule 1 = 7.6/10 (sources: ATS/ashby)
-- **allica-bank · Senior Growth Marketing Executive**: Role 2 · Proof 1.6 · Scope 2 · Seniority 1 · Work rule 1 = 7.6/10 (sources: ATS/ashby)
+- **garden3d · Head of Marketing & Communications**: Role 3 · Proof 2.2 · Scope 2 · Seniority 1 · Work rule 0.75 = 8.9/10 (sources: We Work Remotely)
+- **Monday.com · Partner Growth Manager**: Role 2 · Proof 2.2 · Scope 2 · Seniority 1 · Work rule 1 = 8.2/10 (sources: Arbeitnow)
+- **ramp · Country Launcher**: Role 3 · Proof 1.8 · Scope 2 · Seniority 1 · Work rule 0.75 = 8.6/10 (sources: ATS/ashby, Arbeitnow)
+- **DISCO · Head of Go-To-Market DISCO Unified Litigation Solution - US Remote**: Role 3 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 0.5 = 8.5/10 (sources: ATS/greenhouse)
+- **vitalize · Field Marketing & Community Lead**: Role 2 · Proof 2.2 · Scope 2 · Seniority 1 · Work rule 0.75 = 8.0/10 (sources: ATS/ashby)
+- **sosafe · Senior Product Marketing Manager, AI-Native Product - Barcelona**: Role 1 · Proof 2.7 · Scope 2 · Seniority 1 · Work rule 1 = 7.7/10 (sources: ATS/ashby)
+- **warp · Channel Partner Manager, Accounting**: Role 2 · Proof 1.6 · Scope 2 · Seniority 1 · Work rule 1 = 7.6/10 (sources: ATS/ashby)
+- **elevenlabs · Hyperscaler & Systems Integrator Partner Manager (North America)**: Role 2 · Proof 1.6 · Scope 2 · Seniority 1 · Work rule 1 = 7.6/10 (sources: ATS/ashby)
+- **synthesia · Senior Lifecycle Manager**: Role 2 · Proof 2.0 · Scope 2 · Seniority 0.5 · Work rule 1 = 7.5/10 (sources: ATS/ashby)
+- **ZoomInfo Technologies LLC · Demand Generation Content Producer**: Role 2 · Proof 2.7 · Scope 1 · Seniority 1 · Work rule 0.75 = 7.5/10 (sources: ATS/greenhouse)
+- **datasnipper · Senior Growth Marketer, Web & Experimentation**: Role 2 · Proof 2.7 · Scope 1 · Seniority 1 · Work rule 0.75 = 7.5/10 (sources: ATS/ashby)
+- **ajax · Country Manager - France (relocation)**: Role 3 · Proof 1.8 · Scope 1 · Seniority 1 · Work rule 0.75 = 7.5/10 (sources: ATS/lever)
+- **sona · Senior Demand Generation Manager**: Role 2 · Proof 2.7 · Scope 1 · Seniority 1 · Work rule 0.75 = 7.5/10 (sources: ATS/ashby)
+- **legora · Senior GTM Manager**: Role 2 · Proof 1.8 · Scope 2 · Seniority 1 · Work rule 0.75 = 7.5/10 (sources: ATS/ashby)
+- **Convera · Partner Marketing Manager**: Role 2 · Proof 2.7 · Scope 1 · Seniority 1 · Work rule 0.75 = 7.5/10 (sources: ATS/greenhouse, Job Seek)
 
 _Pre-scores from text. The job-hunter skill reads each role in full and confirms the score before anything is proposed._
