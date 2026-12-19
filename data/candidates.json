@@ -3,6 +3,7 @@
   "source": "ATS/ashby",
   "sources": [
    "ATS/ashby",
+   "Arbeitnow",
    "Job Seek"
   ],
   "title": "Founding Product Marketing - Alan Precision",
@@ -48,7 +49,7 @@
   "years_required": null,
   "company_proposed_before": true,
   "seen_before": false,
-  "description_excerpt": "HEALTH CAN’T WAIT. \n\nNot for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n\nAlan exists to end the wait.\n\nHealth is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way.\n\nSo we are building the new "
+  "description_excerpt": "Health can’t wait . Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something we build, every day. It’s not solely a question of willpower. It’s the healthcare system itself that needs to work for everyone, in a sustainable way. So we are building the new stan"
  },
  {
   "source": "Arbeitnow",
@@ -252,7 +253,8 @@
  {
   "source": "ATS/ashby",
   "sources": [
-   "ATS/ashby"
+   "ATS/ashby",
+   "Arbeitnow"
   ],
   "title": "Growth Marketing",
   "company": "axle-careers",
@@ -260,7 +262,7 @@
   "remote": true,
   "posted_at": "2026-12-17T17:30:10.635000+00:00",
   "employment_type": "FullTime",
-  "salary": "£75K – £200K",
+  "salary": "",
   "url": "https://jobs.ashbyhq.com/axle-careers/a6b49b88-4553-4f79-9c44-9ecfdd3a8890",
   "apply_url": "https://jobs.ashbyhq.com/axle-careers/a6b49b88-4553-4f79-9c44-9ecfdd3a8890",
   "ats": "ashby",
@@ -296,7 +298,7 @@
   "years_required": null,
   "company_proposed_before": false,
   "seen_before": false,
-  "description_excerpt": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control hundreds of thousands of energy assets.\n\nWe’re building in a legacy industry and moving gigawatt-hours of electrons in the real world, but we operate at lightning speed, and we’re growing the team to meet customer demand.\n\nWe’re proud to be supported by world-leading investors, including Energize Capital and Accel.\n\nRead more about what w"
+  "description_excerpt": "At Axle Energy, we’re building the infrastructure that will underpin the decarbonised energy system. Our software moves energy usage to times when electricity is cheap and green, by controlling vehicle charging, heating systems, and home batteries. We control hundreds of thousands of energy assets. We’re building in a legacy industry and moving gigawatt-hours of electrons in the real world, but we operate at lightning speed, and we’re growing the team to meet customer demand. We’re proud to be supported by world-leading investors, including Energize Capital and Accel. Read more about what we’r"
  },
  {
   "source": "ATS/lever",
@@ -434,23 +436,22 @@
   "description_excerpt": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA"
  },
  {
-  "source": "ATS/ashby",
+  "source": "Arbeitnow",
   "sources": [
-   "ATS/ashby"
+   "Arbeitnow"
   ],
-  "title": "Senior Field Marketing Manager, UK & Ireland (London)",
-  "company": "clickhouse",
-  "location": "United Kingdom",
-  "remote": true,
-  "posted_at": "2026-11-24T00:07:38.416000+00:00",
-  "employment_type": "FullTime",
-  "salary": "€96,321 – €131,985 • Offers Equity",
-  "url": "https://jobs.ashbyhq.com/clickhouse/4ca8a241-1f09-498a-b8cc-09c9bcce1fd3",
-  "apply_url": "https://jobs.ashbyhq.com/clickhouse/4ca8a241-1f09-498a-b8cc-09c9bcce1fd3",
-  "ats": "ashby",
-  "ats_slug": "clickhouse",
-  "ats_id": "4ca8a241-1f09-498a-b8cc-09c9bcce1fd3",
-  "workplace": "Remote",
+  "title": "Portfolio Growth Marketing Expert",
+  "company": "Multiplier Holdings",
+  "location": "UK - Remote",
+  "remote": false,
+  "posted_at": "2026-12-18T12:40:14+00:00",
+  "employment_type": "Full Time",
+  "salary": "",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/multiplier-holdings/remote-portfolio-growth-marketing-expert-180337",
+  "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/multiplier-holdings/remote-portfolio-growth-marketing-expert-180337",
+  "tags": [
+   "Business Operations"
+  ],
   "tier": 2,
   "score": 7.3,
   "rubric": "Role 2 · Proof 1.3 · Scope 2 · Seniority 1 · Work rule 1 = 7.3/10",
@@ -458,11 +459,11 @@
   "gates_flagged": [],
   "proof_hits": [
    "pipeline",
-   "demand",
    "events",
-   "messaging",
-   "b2b saas",
-   "saas"
+   "content",
+   "brand",
+   "vc",
+   "ai"
   ],
   "scope_hits": [
    "own the",
@@ -476,7 +477,7 @@
   "years_required": null,
   "company_proposed_before": false,
   "seen_before": false,
-  "description_excerpt": "ClickHouse is hiring a Senior Field Marketing Manager to build our field presence across the UK and Ireland. This is our first dedicated marketing hire for the region, and a foundational role. You’ll own the regional strategy, choose the events worth investing in, and run them end to end, with a direct line from your work to pipeline and new signups.\n\nYou’ll report to the Head of Regional Marketing, EMEA, and work closely with sales, product marketing, developer advocacy, engineering and product. ClickHouse sits where open source meets enterprise, so your events need to earn the trust of techn"
+  "description_excerpt": "Location: London or remote (GMT or CET timezone) Working Pattern: Full Time Reports to: Growth Lead About Multiplier Multiplier is a technology company that acquires and partners with professional services firms (accounting, tax and advisory) across the UK, Asia-Pacific and North America. Our portfolio firms are expert-led and mostly grow through referrals. Few have dedicated marketing or sales capacity. The role You will be a hands-on growth marketer shared across our portfolio firms. You will generate qualified pipeline and make sure it turns into booked meetings for firm leaders. You will w"
  },
  {
   "source": "ATS/ashby",
@@ -577,241 +578,6 @@
   "company_proposed_before": false,
   "seen_before": false,
   "description_excerpt": "About Teleport\n\nDon't wait for the future of infrastructure. Be part of it.\n\nTeleport is the AI Infrastructure Identity Company. We're solving one of the hardest problems in security: giving every human, machine, workload, and AI agent a cryptographically secured identity, improving engineering velocity while maintaining security. We make trusted computing simple. This gives you the freedom, power, and autonomy to build and innovate with confidence.\n\nRemote-first and globally distributed, we work with companies like Nasdaq, DoorDash, and Elastic to secure infrastructure for an AI world.\n\n\n\nWe "
- },
- {
-  "source": "Job Seek",
-  "sources": [
-   "Job Seek"
-  ],
-  "title": "Head of Growth Marketing [REMOTE]",
-  "company": "Upbound",
-  "location": "North Salt Lake",
-  "remote": true,
-  "posted_at": "",
-  "employment_type": "",
-  "salary": "",
-  "url": "https://jseek.co/en/company/upbound?show=82bebc24-74f3-4ee3-89ce-b908d4510dfb",
-  "apply_url": "https://jseek.co/en/company/upbound?show=82bebc24-74f3-4ee3-89ce-b908d4510dfb",
-  "jseek_query": {
-   "q": "head of growth",
-   "wm": "remote",
-   "locale": "en"
-  },
-  "tier": 3,
-  "score": 7.5,
-  "rubric": "Role 3 · Proof 1.5 · Scope 1.5 · Seniority 1 · Work rule 0.5 = 7.5/10",
-  "gates_failed": [],
-  "gates_flagged": [
-   "Fresh: no posted date on the source",
-   "Work rule: Remote, region not stated"
-  ],
-  "proof_hits": [],
-  "scope_hits": [],
-  "location_priority": 1,
-  "where": "Remote, region not stated",
-  "contract_friendly": false,
-  "job_type": "not stated",
-  "rank": 7.5,
-  "years_required": null,
-  "company_proposed_before": false,
-  "seen_before": false,
-  "description_excerpt": ""
- },
- {
-  "source": "ATS/ashby",
-  "sources": [
-   "ATS/ashby"
-  ],
-  "title": "Sr. Demand Generation Manager",
-  "company": "ambient.ai",
-  "location": "Redwood City",
-  "remote": true,
-  "posted_at": "2026-12-03T22:53:55.829000+00:00",
-  "employment_type": "FullTime",
-  "salary": "$150K – $170K • Offers Equity",
-  "url": "https://jobs.ashbyhq.com/ambient.ai/796dc34b-c5dc-4916-ada0-f58354acefb4",
-  "apply_url": "https://jobs.ashbyhq.com/ambient.ai/796dc34b-c5dc-4916-ada0-f58354acefb4",
-  "ats": "ashby",
-  "ats_slug": "ambient.ai",
-  "ats_id": "796dc34b-c5dc-4916-ada0-f58354acefb4",
-  "workplace": "Hybrid",
-  "tier": 2,
-  "score": 7.5,
-  "rubric": "Role 2 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 0.5 = 7.5/10",
-  "gates_failed": [],
-  "gates_flagged": [
-   "Work rule: Remote, region not stated"
-  ],
-  "proof_hits": [
-   "gtm",
-   "pipeline",
-   "demand",
-   "saas",
-   "startup",
-   "creator",
-   "ai",
-   "automation",
-   "hubspot"
-  ],
-  "scope_hits": [
-   "own the",
-   "end to end"
-  ],
-  "location_priority": 1,
-  "where": "Remote, region not stated",
-  "contract_friendly": false,
-  "job_type": "full-time",
-  "rank": 7.5,
-  "years_required": null,
-  "company_proposed_before": false,
-  "seen_before": false,
-  "description_excerpt": "Build a safer world with us, one incident at a time.\n\nAmbient.ai is the category creator and leader in Agentic Physical Security. Powered by Ambient Pulsar, the first reasoning Vision-Language Model purpose-built for physical security, our platform seamlessly integrates with existing security cameras and physical access control systems to unify monitoring, access control, threat assessment, response, and investigations through an always-on reasoning layer that augments security operators with superhuman capabilities. The results: 95% fewer false alarms, investigations 20x faster, and 10x faste"
- },
- {
-  "source": "ATS/greenhouse",
-  "sources": [
-   "ATS/greenhouse"
-  ],
-  "title": "Head of Partnerships",
-  "company": "mavenclinic",
-  "location": "Remote",
-  "remote": true,
-  "posted_at": "2026-12-09T14:54:05+00:00",
-  "employment_type": "",
-  "salary": "",
-  "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8970573002",
-  "apply_url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8970573002",
-  "ats": "greenhouse",
-  "ats_slug": "mavenclinic",
-  "ats_id": "8970573002",
-  "workplace": "",
-  "tier": 3,
-  "enrich_error": "HTTP Error 429: Too Many Requests",
-  "score": 7.5,
-  "rubric": "Role 3 · Proof 1.5 · Scope 1.5 · Seniority 1 · Work rule 0.5 = 7.5/10",
-  "gates_failed": [],
-  "gates_flagged": [
-   "Work rule: Remote, region not stated"
-  ],
-  "proof_hits": [],
-  "scope_hits": [],
-  "location_priority": 1,
-  "where": "Remote, region not stated",
-  "contract_friendly": false,
-  "job_type": "not stated",
-  "rank": 7.5,
-  "years_required": null,
-  "company_proposed_before": false,
-  "seen_before": false,
-  "description_excerpt": ""
- },
- {
-  "source": "ATS/ashby",
-  "sources": [
-   "ATS/ashby"
-  ],
-  "title": "Growth Marketing Sr. Associate, Paid Social & New Channels",
-  "company": "acorns",
-  "location": "Remote",
-  "remote": true,
-  "posted_at": "2026-12-09T23:18:55.176000+00:00",
-  "employment_type": "FullTime",
-  "salary": "",
-  "url": "https://jobs.ashbyhq.com/Acorns/f221bf93-f4e3-41cd-9beb-c745bf8c0123",
-  "apply_url": "https://jobs.ashbyhq.com/Acorns/f221bf93-f4e3-41cd-9beb-c745bf8c0123",
-  "ats": "ashby",
-  "ats_slug": "acorns",
-  "ats_id": "f221bf93-f4e3-41cd-9beb-c745bf8c0123",
-  "workplace": "Remote",
-  "tier": 2,
-  "score": 7.5,
-  "rubric": "Role 2 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 0.5 = 7.5/10",
-  "gates_failed": [],
-  "gates_flagged": [
-   "Work rule: Remote, region not stated"
-  ],
-  "proof_hits": [
-   "launch",
-   "events",
-   "community",
-   "messaging",
-   "startup",
-   "experiment",
-   "from scratch",
-   "from zero",
-   "zero to one"
-  ],
-  "scope_hits": [
-   "from scratch",
-   "from zero",
-   "zero to one",
-   "end to end"
-  ],
-  "location_priority": 1,
-  "where": "Remote, region not stated",
-  "contract_friendly": false,
-  "job_type": "full-time",
-  "rank": 7.5,
-  "years_required": 5,
-  "company_proposed_before": false,
-  "seen_before": false,
-  "description_excerpt": "At Acorns, our mission is to look after the financial best interests of the up-and-coming, beginning with the empowering, proud step of micro-investing. How do we accomplish our mission? Our values.\n\n\n\nLead With Heart - With compassion, integrity, and tenacity, inspire yourself and others to move past all previous thresholds of possibility\n\n\n\nMake Bold Decisions - We are creating a new world. Be optimistic, adventurous, and courageous. Leap fearlessly into the future\n\n\n\nAlways Build Trust - Say what you mean, mean what you say, and do what you say you’re going to do. We are all owners. We are "
- },
- {
-  "source": "ATS/greenhouse",
-  "sources": [
-   "ATS/greenhouse"
-  ],
-  "title": "Product Marketing Manager",
-  "company": "Workera AI",
-  "location": "Remote",
-  "remote": true,
-  "posted_at": "2026-12-18T00:09:45+00:00",
-  "employment_type": "",
-  "salary": "",
-  "url": "https://job-boards.greenhouse.io/workera/jobs/4765633005",
-  "apply_url": "https://job-boards.greenhouse.io/workera/jobs/4765633005",
-  "ats": "greenhouse",
-  "ats_slug": "workera",
-  "ats_id": "4765633005",
-  "workplace": "",
-  "tier": 1,
-  "score": 7.5,
-  "rubric": "Role 1 · Proof 3 · Scope 2 · Seniority 1 · Work rule 0.5 = 7.5/10",
-  "gates_failed": [],
-  "gates_flagged": [
-   "Work rule: Remote, region not stated"
-  ],
-  "proof_hits": [
-   "go-to-market",
-   "launch",
-   "pipeline",
-   "content",
-   "positioning",
-   "messaging",
-   "b2b saas",
-   "saas",
-   "startup",
-   "from scratch",
-   "founder",
-   "ai"
-  ],
-  "scope_hits": [
-   "founding",
-   "from scratch",
-   "own the",
-   "end to end",
-   "small team"
-  ],
-  "location_priority": 1,
-  "where": "Remote, region not stated",
-  "contract_friendly": false,
-  "job_type": "not stated",
-  "rank": 7.5,
-  "years_required": null,
-  "company_proposed_before": false,
-  "seen_before": false,
-  "description_excerpt": "Everyone's racing to build AI. Workera exists for the 8 billion people who have to work alongside it. While the world's attention is on building new tools, someone has to solve the other side of the equation: the people. The workforce is going through its biggest transformation in a generation, and most organizations are navigating it blind, without the data to know what their people can actually do, where the gaps are, or how fast to close them. That's what we build. Workera's skills intelligence platform gives organizations verified, decision-grade data on what their people can do, so they c"
  },
  {
   "source": "ATS/greenhouse",
@@ -1250,48 +1016,47 @@
   "sources": [
    "ATS/greenhouse"
   ],
-  "title": "Marketing Manager - Market Data",
-  "company": "Alpaca ",
-  "location": "Remote - Europe",
+  "title": "Field Marketing and Events Manager",
+  "company": "Rithum",
+  "location": "United Kingdom - Remote",
   "remote": true,
-  "posted_at": "2026-11-11T21:42:22+00:00",
+  "posted_at": "2026-11-07T00:05:10+00:00",
   "employment_type": "",
   "salary": "",
-  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6254813004",
-  "apply_url": "https://job-boards.greenhouse.io/alpaca/jobs/6254813004",
+  "url": "https://job-boards.greenhouse.io/rithum/jobs/8360637",
+  "apply_url": "https://job-boards.greenhouse.io/rithum/jobs/8360637",
   "ats": "greenhouse",
-  "ats_slug": "alpaca",
-  "ats_id": "6254813004",
+  "ats_slug": "rithum",
+  "ats_id": "8360637",
   "workplace": "",
-  "tier": 1,
+  "tier": 2,
   "score": 7.0,
-  "rubric": "Role 1 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 1 = 7.0/10",
+  "rubric": "Role 2 · Proof 2.0 · Scope 1 · Seniority 1 · Work rule 1 = 7.0/10",
   "gates_failed": [],
   "gates_flagged": [],
   "proof_hits": [
-   "go-to-market",
-   "new market",
-   "launch",
+   "partnership",
+   "pipeline",
+   "demand",
    "events",
-   "community",
-   "positioning",
-   "saas",
-   "automation",
+   "content",
+   "brand",
+   "ecosystem",
+   "ai",
    "hubspot"
   ],
   "scope_hits": [
-   "own the",
-   "y combinator"
+   "end-to-end"
   ],
   "location_priority": 3,
   "where": "Remote · Europe/EMEA",
   "contract_friendly": false,
   "job_type": "not stated",
   "rank": 7.3,
-  "years_required": 5,
+  "years_required": null,
   "company_proposed_before": false,
   "seen_before": false,
-  "description_excerpt": "Who We Are: Alpaca is a US-headquartered, global leader in agent-first brokerage infrastructure for stocks, ETFs, options, crypto, fixed income, 24/5 trading, and more. Amongst our subsidiaries, Alpaca is a licensed financial services company, serving hundreds of financial institutions across 40 countries with our institutional-grade APIs. This includes broker-dealers, investment advisors, wealth managers, hedge funds, and crypto exchanges, totalling over 10 million brokerage accounts. Our global team is a diverse group of experienced engineers, traders, and brokerage professionals who are wor"
+  "description_excerpt": "Rithum™ is the world’s most trusted commerce network, accelerating how brands, suppliers, and retailers work together to deliver seamless e-commerce experiences. We provide an unmatched platform for brands and retailers, enabling them to accelerate growth, optimise operations across channels, scale product offerings and enhance margins. Today, more than 40,000 companies trust Rithum to grow their business across hundreds of channels, representing over $50 billion in annual GMV. Using our commerce, marketing, and delivery solutions, our customers create optimised consumer shopping journeys from"
  },
  {
   "source": "ATS/greenhouse",
@@ -1433,51 +1198,6 @@
   "company_proposed_before": false,
   "seen_before": false,
   "description_excerpt": "Cato Networks is the converged network and security cloud for the AI era. As AI reshapes cybersecurity, enterprises face a dual challenge: unlocking AI’s potential while defending against AI-driven attacks. Cato addresses both through a unified, cloud-native platform, providing the visibility and context to prioritize risks and stop threats in real time across users, applications, data, and AI agents. Join us as we scale: take on ambitious technological challenges and shape the next generation of enterprise security at a company trusted by thousands of organizations worldwide. Cato Networks is"
- },
- {
-  "source": "ATS/greenhouse",
-  "sources": [
-   "ATS/greenhouse"
-  ],
-  "title": "Head of Marketing",
-  "company": "dmg events",
-  "location": "Dubai",
-  "remote": null,
-  "posted_at": "2026-12-11T09:09:07+00:00",
-  "employment_type": "",
-  "salary": "",
-  "url": "https://job-boards.greenhouse.io/dmgevents/jobs/8476041",
-  "apply_url": "https://job-boards.greenhouse.io/dmgevents/jobs/8476041",
-  "ats": "greenhouse",
-  "ats_slug": "dmgevents",
-  "ats_id": "8476041",
-  "workplace": "",
-  "tier": 3,
-  "score": 7.0,
-  "rubric": "Role 3 · Proof 2.0 · Scope 0 · Seniority 1 · Work rule 1 = 7.0/10",
-  "gates_failed": [],
-  "gates_flagged": [],
-  "proof_hits": [
-   "partnership",
-   "international",
-   "lead generation",
-   "events",
-   "content",
-   "brand",
-   "positioning",
-   "messaging",
-   "automation"
-  ],
-  "scope_hits": [],
-  "location_priority": 3,
-  "where": "MENA/Africa",
-  "contract_friendly": false,
-  "job_type": "not stated",
-  "rank": 7.3,
-  "years_required": null,
-  "company_proposed_before": false,
-  "seen_before": false,
-  "description_excerpt": "JOB PURPOSE: The Head of Marketing is responsible for leading the development and execution of integrated marketing strategies for an energy conference and exhibition. The role provides strategic leadership for all marketing activity, ensuring commercial objectives are achieved through effective audience acquisition, brand development, customer engagement and revenue growth. The Head of Marketing oversees the full marketing lifecycle, leading high-performing teams while driving innovation, operational excellence and marketing best practice. Working closely with senior commercial, content, oper"
  },
  {
   "source": "ATS/greenhouse",
@@ -1625,6 +1345,53 @@
   "company_proposed_before": false,
   "seen_before": false,
   "description_excerpt": "Eucalyptus is now part of Hims & Hers. Together we support 2.9 million patients internationally, on a shared mission to help the world feel great through the power of better health. We’re building a future where nothing stands in the way of personalised, high quality care that the traditional system cannot deliver. We’re looking for people excited by the size and intensity of this challenge. Few moments in a career combine a mission with real impact, a platform with real scale, and a company expanding across borders and rethinking how healthcare is delivered. You’ll work three days a week in t"
+ },
+ {
+  "source": "Workday",
+  "sources": [
+   "Workday"
+  ],
+  "title": "Manager, Partner Marketing – Customer Stories",
+  "company": "Salesforce",
+  "location": "4 Locations",
+  "remote": false,
+  "posted_at": "2026-12-18T11:00:08.500494+00:00",
+  "employment_type": "Full time",
+  "salary": "",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Manager--Partner-Marketing---Customer-Stories_JR372309",
+  "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Manager--Partner-Marketing---Customer-Stories_JR372309/apply",
+  "workday_path": "/job/Illinois---Chicago/Manager--Partner-Marketing---Customer-Stories_JR372309",
+  "workday_api": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site",
+  "tier": 2,
+  "score": 7.3,
+  "rubric": "Role 2 · Proof 1.8 · Scope 2 · Seniority 1 · Work rule 0.5 = 7.3/10",
+  "gates_failed": [],
+  "gates_flagged": [
+   "Work rule: 4 Locations"
+  ],
+  "proof_hits": [
+   "pipeline",
+   "events",
+   "content",
+   "positioning",
+   "messaging",
+   "saas",
+   "ai",
+   "agents"
+  ],
+  "scope_hits": [
+   "own the",
+   "end to end"
+  ],
+  "location_priority": 1,
+  "where": "4 Locations",
+  "contract_friendly": false,
+  "job_type": "full-time",
+  "rank": 7.3,
+  "years_required": null,
+  "company_proposed_before": false,
+  "seen_before": false,
+  "description_excerpt": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Marketing & Communications Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's c"
  },
  {
   "source": "ATS/ashby",
@@ -1997,6 +1764,50 @@
   "description_excerpt": "We started building Marshmallow in 2017. Since then, we’ve grown from 3 to 700+ people, gained unicorn status, raised ~£140M over three funding rounds, turned profitable, insured millions of drivers and lent millions in car loans.\n\n\n\nBut we’re only just getting started. Our goal is to become one of the largest financial services providers in the world. Over the next 10 years we’ll grow exponentially, not only by scaling our existing products, but also by building new ones.\n\n\n\nTo achieve our goals we need incredibly ambitious, commercially driven people who never settle for ‘good enough’. Marsh"
  },
  {
+  "source": "Arbeitnow",
+  "sources": [
+   "Arbeitnow"
+  ],
+  "title": "Lifecycle (Partner) Marketing Manager",
+  "company": "ClassPass",
+  "location": "United Kingdom",
+  "remote": false,
+  "posted_at": "2026-12-19T09:40:13+00:00",
+  "employment_type": "Full Time",
+  "salary": "",
+  "url": "https://www.arbeitnow.co.uk/jobs/companies/classpass/lifecycle-partner-marketing-manager-united-kingdom-86909",
+  "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/classpass/lifecycle-partner-marketing-manager-united-kingdom-86909",
+  "tags": [
+   "Marketing"
+  ],
+  "tier": 2,
+  "score": 7.0,
+  "rubric": "Role 2 · Proof 1.3 · Scope 2 · Seniority 1 · Work rule 0.75 = 7.0/10",
+  "gates_failed": [],
+  "gates_flagged": [],
+  "proof_hits": [
+   "international",
+   "launch",
+   "messaging",
+   "from scratch",
+   "ai",
+   "automation"
+  ],
+  "scope_hits": [
+   "from scratch",
+   "own the"
+  ],
+  "location_priority": 2,
+  "where": "Europe (on-site/hybrid): United Kingdom",
+  "contract_friendly": false,
+  "job_type": "full-time",
+  "rank": 7.15,
+  "years_required": null,
+  "company_proposed_before": false,
+  "seen_before": false,
+  "description_excerpt": "At Playlist, life's richest moments happen when people step away from screens to move, connect, explore, and play. We're building the definitive platform for intentional living, connecting people with inspiring experiences in fitness, wellness, and beyond. With popular brands like Mindbody and ClassPass, Playlist empowers businesses and individuals, making it effortless for aspirations to become actions. Join us in reshaping technology's role to foster meaningful, real-world connections. ClassPass offers thousands of fitness and wellness experiences worldwide, helping people lead active, balan"
+ },
+ {
   "source": "ATS/ashby",
   "sources": [
    "ATS/ashby"
@@ -2043,52 +1854,6 @@
   "company_proposed_before": false,
   "seen_before": false,
   "description_excerpt": "WHY HARVEY\n\nAt Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come.\n\nThis is a rare chance to help build a generational company at a true inflection point. We have strong product-market fit and world-class investor support. We’re scaling fast and defining a new category in real time. The work is ambitious, the bar is high, and the opportunity for growth — personal, professional, and financial — is unmatched.\n\nOu"
- },
- {
-  "source": "ATS/ashby",
-  "sources": [
-   "ATS/ashby"
-  ],
-  "title": "Field Marketing Lead",
-  "company": "jobs-valence",
-  "location": "London, UK",
-  "remote": true,
-  "posted_at": "2026-11-04T17:38:47.154000+00:00",
-  "employment_type": "FullTime",
-  "salary": "",
-  "url": "https://jobs.ashbyhq.com/jobs-valence/e6d3bb04-5f7d-4e58-a3e9-04d5b572a890",
-  "apply_url": "https://jobs.ashbyhq.com/jobs-valence/e6d3bb04-5f7d-4e58-a3e9-04d5b572a890",
-  "ats": "ashby",
-  "ats_slug": "jobs-valence",
-  "ats_id": "e6d3bb04-5f7d-4e58-a3e9-04d5b572a890",
-  "workplace": "Hybrid",
-  "tier": 2,
-  "score": 6.8,
-  "rubric": "Role 2 · Proof 1.8 · Scope 1 · Seniority 1 · Work rule 1 = 6.8/10",
-  "gates_failed": [],
-  "gates_flagged": [],
-  "proof_hits": [
-   "partnership",
-   "pipeline",
-   "demand",
-   "events",
-   "content",
-   "messaging",
-   "startup",
-   "ai"
-  ],
-  "scope_hits": [
-   "own the"
-  ],
-  "location_priority": 3,
-  "where": "Remote · Europe/EMEA",
-  "contract_friendly": false,
-  "job_type": "full-time",
-  "rank": 7.1,
-  "years_required": 5,
-  "company_proposed_before": false,
-  "seen_before": false,
-  "description_excerpt": "We're the only company pioneering leadership coaching for large enterprises in an AI-first way. Our mission is to transform how the world's biggest companies approach learning and development, helping teams work better together through AI-powered personalization that adapts to individual goals and organizational culture using the latest advances in machine learning and natural language processing.\n\nLearn more about our work with Microsoft: Valence Brings AI Coaching More Deeply Into the Flow of Work with Microsoft 365 https://www.valence.co/blog/valence-microsoft-365-may-2026\n\nWe've been featu"
  },
  {
   "source": "ATS/greenhouse",
@@ -2229,6 +1994,54 @@
   "company_proposed_before": false,
   "seen_before": false,
   "description_excerpt": "Build with us\n\nBusinesses deserve better from finance. Less friction, more freedom. Since 2004, Mollie has been on a mission to make payments and money management effortless for every business in Europe.\n\nToday, more than 250,000 companies trust our all-in-one platform to get paid, manage money and grow on their terms. Simple, scalable and built with real businesses in mind.\n\nWe're one of Europe's fastest-growing fintechs, with 900+ Mollies across 12+ locations. Our people make this growth possible. We move fast, build with purpose and care deeply about our customers. Whether you're solving pr"
+ },
+ {
+  "source": "ATS/ashby",
+  "sources": [
+   "ATS/ashby"
+  ],
+  "title": "Principal Product Marketing Manager, Creation",
+  "company": "synthesia",
+  "location": "London",
+  "remote": true,
+  "posted_at": "2026-12-16T16:58:33.045000+00:00",
+  "employment_type": "FullTime",
+  "salary": "",
+  "url": "https://jobs.ashbyhq.com/synthesia/69664718-474f-4141-80bf-4ddcc3c3dfd8",
+  "apply_url": "https://jobs.ashbyhq.com/synthesia/69664718-474f-4141-80bf-4ddcc3c3dfd8",
+  "ats": "ashby",
+  "ats_slug": "synthesia",
+  "ats_id": "69664718-474f-4141-80bf-4ddcc3c3dfd8",
+  "workplace": "Hybrid",
+  "tier": 1,
+  "score": 6.8,
+  "rubric": "Role 1 · Proof 1.8 · Scope 2 · Seniority 1 · Work rule 1 = 6.8/10",
+  "gates_failed": [],
+  "gates_flagged": [],
+  "proof_hits": [
+   "go-to-market",
+   "launch",
+   "brand",
+   "positioning",
+   "messaging",
+   "from zero",
+   "vc",
+   "ai"
+  ],
+  "scope_hits": [
+   "from zero",
+   "own the",
+   "end to end"
+  ],
+  "location_priority": 3,
+  "where": "Remote · Europe/EMEA",
+  "contract_friendly": false,
+  "job_type": "full-time",
+  "rank": 7.1,
+  "years_required": null,
+  "company_proposed_before": false,
+  "seen_before": false,
+  "description_excerpt": "Synthesia is the world’s leading AI video platform for business, used by over 90% of the Fortune 100. Founded in 2017, the company is headquartered in London, with offices and teams across Europe and the US. \n\nAs AI continues to shape the way we live and work, Synthesia develops products to enhance visual communication and enterprise skill development, helping people work better and stay at the center of successful organizations.\n\nFollowing our recent Series E funding round, where we raised $200 million, our valuation stands at $4 billion. Our total funding exceeds $530 million from premier in"
  },
  {
   "source": "ATS/ashby",
@@ -2468,54 +2281,6 @@
   "description_excerpt": "ABOUT POSTHOG\n\nPostHog is your product’s context layer. It ingests and stores your analytics, errors, replays, and business data so you and your agents can query and act on it.\n\nWe launched out of Y Combinator's W20 cohort https://posthog.com/handbook/story. We've since shipped more than a dozen products, including:\n\n - A suite of analytics and observability tools, including product analytics https://posthog.com/product-analytics, replay vision https://posthog.com/replay-vision, AI observability https://posthog.com/ai-observability, and error tracking https://posthog.com/error-tracking\n\n - Pos"
  },
  {
-  "source": "ATS/greenhouse",
-  "sources": [
-   "ATS/greenhouse"
-  ],
-  "title": "Global GTM Strategy Lead (Starlink)",
-  "company": "SpaceX",
-  "location": "Redmond, WA",
-  "remote": null,
-  "posted_at": "2026-12-10T21:50:22+00:00",
-  "employment_type": "",
-  "salary": "",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8981951002?gh_jid=8981951002",
-  "apply_url": "https://boards.greenhouse.io/spacex/jobs/8981951002?gh_jid=8981951002",
-  "ats": "greenhouse",
-  "ats_slug": "spacex",
-  "ats_id": "8981951002",
-  "workplace": "",
-  "tier": 2,
-  "score": 7.1,
-  "rubric": "Role 2 · Proof 1.6 · Scope 2 · Seniority 1 · Work rule 0.5 = 7.1/10",
-  "gates_failed": [],
-  "gates_flagged": [
-   "Work rule: Redmond, WA"
-  ],
-  "proof_hits": [
-   "referral",
-   "go-to-market",
-   "gtm",
-   "launch",
-   "pipeline",
-   "content",
-   "startup"
-  ],
-  "scope_hits": [
-   "own the",
-   "end to end"
-  ],
-  "location_priority": 1,
-  "where": "Redmond, WA",
-  "contract_friendly": false,
-  "job_type": "not stated",
-  "rank": 7.1,
-  "years_required": 3,
-  "company_proposed_before": false,
-  "seen_before": false,
-  "description_excerpt": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. GLOBAL GTM STRATEGY LEAD (STARLINK) As the GTM Strategy Lead, you will make Starlink Consumer's global go-to-market organization run as one system. The organization has four regional growth teams (US/Canada, LATAM, Europe, and APAC), and is growing rapidly. This role will own the operating cadence, the market plans, a"
- },
- {
   "source": "ATS/ashby",
   "sources": [
    "ATS/ashby"
@@ -2597,6 +2362,49 @@
   "company_proposed_before": false,
   "seen_before": false,
   "description_excerpt": "The role As the Online Growth Marketing Lead for HelloFresh Nordics, you will lead our regional digital customer acquisition engine. You will own the overarching online marketing strategy, multi-channel execution, budget allocation, and acquisition performance across the Nordic markets. Balancing data-driven performance marketing with long-term organizational building, you will partner closely with global cross-functional teams and local stakeholders to scale growth, optimize our channel mix and testing roadmap, and build a high-performing, collaborative team culture. Above all, we are looking"
+ },
+ {
+  "source": "ATS/ashby",
+  "sources": [
+   "ATS/ashby",
+   "We Work Remotely"
+  ],
+  "title": "Senior Lifecycle Marketing Manager",
+  "company": "clickhouse",
+  "location": "United Kingdom",
+  "remote": true,
+  "posted_at": "2026-12-17T17:32:06.097000+00:00",
+  "employment_type": "FullTime",
+  "salary": "",
+  "url": "https://jobs.ashbyhq.com/clickhouse/671c16fc-7793-4a1f-8d65-aca4b8e6f65c",
+  "apply_url": "https://jobs.ashbyhq.com/clickhouse/671c16fc-7793-4a1f-8d65-aca4b8e6f65c",
+  "ats": "ashby",
+  "ats_slug": "clickhouse",
+  "ats_id": "671c16fc-7793-4a1f-8d65-aca4b8e6f65c",
+  "workplace": "Remote",
+  "tier": 2,
+  "score": 6.7,
+  "rubric": "Role 2 · Proof 0.7 · Scope 2 · Seniority 1 · Work rule 1 = 6.7/10",
+  "gates_failed": [],
+  "gates_flagged": [],
+  "proof_hits": [
+   "pipeline",
+   "community",
+   "content"
+  ],
+  "scope_hits": [
+   "own the",
+   "end-to-end"
+  ],
+  "location_priority": 3,
+  "where": "Remote · Europe/EMEA",
+  "contract_friendly": false,
+  "job_type": "full-time",
+  "rank": 7.0,
+  "years_required": null,
+  "company_proposed_before": false,
+  "seen_before": false,
+  "description_excerpt": "Headquarters: United Kingdom ClickHouse is hiring its first Senior Lifecycle Marketing Manager to own how we engage, activate, and grow our user base across the entire customer journey. Your mission is to turn Cloud signups, trial users, and prospects into pipeline and self-serve MRR through behavior-driven lifecycle programs across email and in-product channels. You'll design the nurture engine that powers both our PLG and sales-led motions. This is a hands-on, individual contributor role. You will build from the ground up as the first lifecycle marketer at ClickHouse, try new marketing strat"
  },
  {
   "source": "ATS/ashby",
@@ -2696,6 +2504,56 @@
   "company_proposed_before": false,
   "seen_before": false,
   "description_excerpt": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search — all deeply integrated and designed for growth. We're building the best developer platform to power the next generation of software companies, and our go-to-market team is scaling fast to match.\n\n\n\nWe're looking for a lead in Go-To-Market Strategic Planning, to shape how Supabase's GTM engine runs. This is a high-leverage, high-ownership role that sits at the intersection of strategy, data, and "
+ },
+ {
+  "source": "ATS/ashby",
+  "sources": [
+   "ATS/ashby"
+  ],
+  "title": "Sr Marketing Manager - Public Sector",
+  "company": "legora",
+  "location": "Stockholm HQ",
+  "remote": null,
+  "posted_at": "2026-11-19T09:51:14.408000+00:00",
+  "employment_type": "FullTime",
+  "salary": "",
+  "url": "https://jobs.ashbyhq.com/legora/5bc1ce0f-878f-4ba4-8d4a-cb4dcc241572",
+  "apply_url": "https://jobs.ashbyhq.com/legora/5bc1ce0f-878f-4ba4-8d4a-cb4dcc241572",
+  "ats": "ashby",
+  "ats_slug": "legora",
+  "ats_id": "5bc1ce0f-878f-4ba4-8d4a-cb4dcc241572",
+  "workplace": "OnSite",
+  "tier": 1,
+  "score": 6.8,
+  "rubric": "Role 1 · Proof 3 · Scope 1 · Seniority 1 · Work rule 0.75 = 6.8/10",
+  "gates_failed": [],
+  "gates_flagged": [],
+  "proof_hits": [
+   "go-to-market",
+   "gtm",
+   "pipeline",
+   "demand",
+   "events",
+   "community",
+   "content",
+   "brand",
+   "positioning",
+   "messaging",
+   "saas",
+   "ai"
+  ],
+  "scope_hits": [
+   "end-to-end"
+  ],
+  "location_priority": 2,
+  "where": "Europe (on-site/hybrid): Stockholm HQ",
+  "contract_friendly": false,
+  "job_type": "full-time",
+  "rank": 6.95,
+  "years_required": 4,
+  "company_proposed_before": false,
+  "seen_before": false,
+  "description_excerpt": "ABOUT US\n\nLegora is redefining how legal work gets done. Not built for lawyers, built with them. We work alongside the world’s best legal teams, who expect excellence, precision, and speed, and we hold ourselves to the same bar.\n\nOur AI-native workspace lets legal professionals move faster, think more clearly, and operate with sharper precision. By analysing thousands of documents in minutes and powering end-to-end workflows, we cut through complexity, teams can focus on what matters: judgment, strategy, and outcomes.\n\n2,100+ customers across 80+ countries trust us, including Cleary Gottlieb, "
  },
  {
   "source": "ATS/greenhouse",
@@ -3340,6 +3198,49 @@
   "description_excerpt": "ABOUT KOMBO\n\nKombo is on a mission to power the world's people data, from hire to retire. We're the unified API for HR, payroll, and recruiting systems: our customers connect once and get access to 250+ integrations, instead of spending months building them one by one.\n\nIndeed, Pleo, and Juicebox run their integrations on Kombo, alongside 400+ other teams, syncing data for 250+ million people worldwide.\n\nWe're past $XXM ARR, backed by $30M+ from YC, Volition Capital, and Acadian Ventures. 80+ people across Berlin and NYC. Take a peek at the team and how we work https://app.notion.com/p/Join-Ko"
  },
  {
+  "source": "ATS/greenhouse",
+  "sources": [
+   "ATS/greenhouse"
+  ],
+  "title": "Event Marketing Manager - EMEA",
+  "company": "Rubrik Job Board",
+  "location": "London, United Kingdom",
+  "remote": null,
+  "posted_at": "2026-12-09T10:49:15+00:00",
+  "employment_type": "",
+  "salary": "",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8467698?gh_jid=8467698",
+  "apply_url": "https://www.rubrik.com/company/careers/departments/job.8467698?gh_jid=8467698",
+  "ats": "greenhouse",
+  "ats_slug": "rubrik",
+  "ats_id": "8467698",
+  "workplace": "",
+  "tier": 2,
+  "score": 6.7,
+  "rubric": "Role 2 · Proof 0.9 · Scope 2 · Seniority 1 · Work rule 0.75 = 6.7/10",
+  "gates_failed": [],
+  "gates_flagged": [],
+  "proof_hits": [
+   "partnership",
+   "pipeline",
+   "events",
+   "ai"
+  ],
+  "scope_hits": [
+   "own the",
+   "end-to-end"
+  ],
+  "location_priority": 2,
+  "where": "Europe (on-site/hybrid): London, United Kingdom",
+  "contract_friendly": false,
+  "job_type": "not stated",
+  "rank": 6.85,
+  "years_required": null,
+  "company_proposed_before": false,
+  "seen_before": false,
+  "description_excerpt": "Senior Event Manager EMEA Location: London or Amsterdam Rubrik is looking for a Senior Event Manager to lead our biggest customer events across EMEA. You’ll own the experience from first concept to post-event results, including our in-person flagship, Forward EMEA, our global virtual summits, and major tradeshows such as it-sa and Infosec. These events are how we meet customers, partners and prospects face to face, and you’ll be accountable for the pipeline they generate as well as how they feel. The role in brief You’ll sit within the EMEA Field Marketing team, leading the creative vision and"
+ },
+ {
   "source": "ATS/ashby",
   "sources": [
    "ATS/ashby"
@@ -3474,49 +3375,50 @@
   "description_excerpt": "Found helps women improve their metabolic health, manage their weight, and find joy in their bodies. Building on our foundation in weight care, we’ve expanded into hormone care and wellness to support women through more of their health journey. Every body is different. We provide evidence-based, personalized care and work to make clinically guided care more accessible and free of judgment. Found has served more than 320,000 members and was named Best Telehealth Platform for Clinical Support by U.S. News & World Report for 2026-2027. About the Opportunity You'll join Found's Lifecycle Marketing"
  },
  {
-  "source": "Workday",
+  "source": "ATS/greenhouse",
   "sources": [
-   "Workday"
+   "ATS/greenhouse"
   ],
-  "title": "Community Manager, Recognition Programs",
-  "company": "Salesforce",
-  "location": "2 Locations",
-  "remote": false,
-  "posted_at": "2026-12-17T11:37:39.004358+00:00",
-  "employment_type": "Full time",
+  "title": "Field Marketing Manager",
+  "company": "Navan",
+  "location": "London, UK",
+  "remote": null,
+  "posted_at": "2026-11-13T22:28:13+00:00",
+  "employment_type": "",
   "salary": "",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Community-Manager--Recognition-Programs_JR372855",
-  "apply_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Community-Manager--Recognition-Programs_JR372855/apply",
-  "workday_path": "/job/Indiana---Indianapolis/Community-Manager--Recognition-Programs_JR372855",
-  "workday_api": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site",
+  "url": "https://navan.com/careers/openings?gh_jid=8384755",
+  "apply_url": "https://navan.com/careers/openings?gh_jid=8384755",
+  "ats": "greenhouse",
+  "ats_slug": "tripactions",
+  "ats_id": "8384755",
+  "workplace": "",
   "tier": 2,
-  "score": 6.8,
-  "rubric": "Role 2 · Proof 1.3 · Scope 2 · Seniority 1 · Work rule 0.5 = 6.8/10",
+  "score": 6.5,
+  "rubric": "Role 2 · Proof 1.8 · Scope 1 · Seniority 1 · Work rule 0.75 = 6.5/10",
   "gates_failed": [],
-  "gates_flagged": [
-   "Work rule: 2 Locations"
-  ],
+  "gates_flagged": [],
   "proof_hits": [
    "partnership",
+   "pipeline",
+   "demand",
    "events",
-   "community",
    "content",
-   "ai",
-   "agents"
+   "brand",
+   "messaging",
+   "ai"
   ],
   "scope_hits": [
-   "own the",
-   "end-to-end"
+   "own the"
   ],
-  "location_priority": 1,
-  "where": "2 Locations",
+  "location_priority": 2,
+  "where": "Europe (on-site/hybrid): London, UK",
   "contract_friendly": false,
-  "job_type": "full-time",
-  "rank": 6.8,
+  "job_type": "not stated",
+  "rank": 6.65,
   "years_required": 5,
   "company_proposed_before": false,
   "seen_before": false,
-  "description_excerpt": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Marketing & Communications Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's c"
+  "description_excerpt": "As Field Marketing Manager for the UK, you’ll be the regional marketing lead based in London - owning and delivering integrated field marketing programs that build brand presence and fuel high-quality pipeline across one of our key markets. You’ll work cross-functionally with Sales, Marketing Ops, Content, and other teams to tailor and activate campaigns that resonate with local audiences, support regional revenue goals, and strengthen Navan’s footprint across Europe. What You’ll Do: Own the UK field marketing strategy and execution plan, aligned to regional expansion priorities and company gr"
  },
  {
   "source": "ATS/greenhouse",
@@ -3615,50 +3517,48 @@
   "sources": [
    "ATS/greenhouse"
   ],
-  "title": "Senior Channel Marketing Manager (Late working hours)",
-  "company": "Conga",
-  "location": "Bulgaria",
+  "title": "Product Marketing Manager",
+  "company": "Duetto Research",
+  "location": "Spain ; United Kingdom; United States",
   "remote": null,
-  "posted_at": "2026-12-11T08:52:51+00:00",
+  "posted_at": "2026-12-19T09:32:56+00:00",
   "employment_type": "",
   "salary": "",
-  "url": "https://job-boards.greenhouse.io/conga/jobs/5317142007",
-  "apply_url": "https://job-boards.greenhouse.io/conga/jobs/5317142007",
+  "url": "https://job-boards.greenhouse.io/duettoresearch/jobs/8472756",
+  "apply_url": "https://job-boards.greenhouse.io/duettoresearch/jobs/8472756",
   "ats": "greenhouse",
-  "ats_slug": "conga",
-  "ats_id": "5317142007",
+  "ats_slug": "duettoresearch",
+  "ats_id": "8472756",
   "workplace": "",
   "tier": 1,
   "score": 6.5,
-  "rubric": "Role 1 · Proof 2.7 · Scope 1 · Seniority 1 · Work rule 0.75 = 6.5/10",
+  "rubric": "Role 1 · Proof 1.8 · Scope 2 · Seniority 1 · Work rule 0.75 = 6.5/10",
   "gates_failed": [],
   "gates_flagged": [],
   "proof_hits": [
-   "partnership",
-   "go-to-market",
-   "gtm",
+   "launch",
    "pipeline",
-   "demand",
-   "events",
-   "community",
-   "content",
-   "brand",
    "positioning",
+   "messaging",
+   "b2b saas",
    "saas",
-   "ecosystem"
+   "from scratch",
+   "ai"
   ],
   "scope_hits": [
-   "own the"
+   "from scratch",
+   "own the",
+   "end-to-end"
   ],
   "location_priority": 2,
-  "where": "Europe (on-site/hybrid): Bulgaria",
+  "where": "Europe (on-site/hybrid): Spain ; United Kingdom; United States",
   "contract_friendly": false,
   "job_type": "not stated",
   "rank": 6.65,
-  "years_required": 5,
+  "years_required": null,
   "company_proposed_before": false,
   "seen_before": false,
-  "description_excerpt": "A career that’s the whole package! At Conga, we’ve built a community where our colleagues can thrive. Here you’ll find opportunities to innovate and support growth through individual and team development, all within an environment where every voice is heard. Conga lines up commercial operations so companies run as connected, smarter businesses. By unifying the people and processes that drive commerce, Conga aligns pricing, quoting, contracting, rebates, and communications so teams stay in sync and buyers keep moving forward. The result is trusted decisions, consistent buyer experiences, and pr"
+  "description_excerpt": "Duetto has never had a strong product marketing function — and 2027 is the year that changes. This is a builder role for someone who's done it before: you'll own the product story, rebuild the product line into a clear good/better/best structure, lead the repositioning from revenue management to profit intelligence, and launch a new foundational product that lets hotel companies feed their AI with their own data. You'll set up the working connections between Product, BDR, Sales, and Customer Success that don't exist today, and use them to sharpen the story every quarter based on what actually "
  },
  {
   "source": "ATS/greenhouse",
@@ -3758,5 +3658,104 @@
   "company_proposed_before": false,
   "seen_before": false,
   "description_excerpt": "We're looking for a Demand Generation Manager to own and scale our paid social engine across LinkedIn and Meta. This is not a campaign manager role - not even close. The right person will architect how we run paid social and how it plugs into the broader digital ecosystem AppsFlyer leads in. You'll lead strategy and execution end-to-end - from campaign structure, messaging, and creatives, to the AI-powered systems behind them - turning paid social into an efficient pipeline engine. This role is ideal for B2B marketers who think like builders - equal parts performance marketer, AI orchestrator,"
+ },
+ {
+  "source": "ATS/lever",
+  "sources": [
+   "ATS/lever"
+  ],
+  "title": "Product Marketing Manager",
+  "company": "wingtra-2",
+  "location": "Zürich",
+  "remote": null,
+  "posted_at": "2026-12-09T08:25:02+00:00",
+  "employment_type": "Full-time",
+  "salary": "",
+  "url": "https://jobs.lever.co/wingtra-2/c3d481e1-eb59-46c2-a1a6-cf8fefa12d77",
+  "apply_url": "https://jobs.lever.co/wingtra-2/c3d481e1-eb59-46c2-a1a6-cf8fefa12d77",
+  "ats": "lever",
+  "ats_slug": "wingtra-2",
+  "ats_id": "c3d481e1-eb59-46c2-a1a6-cf8fefa12d77",
+  "workplace": "hybrid",
+  "tier": 1,
+  "score": 6.5,
+  "rubric": "Role 1 · Proof 2.0 · Scope 2 · Seniority 1 · Work rule 0.5 = 6.5/10",
+  "gates_failed": [],
+  "gates_flagged": [
+   "Work rule: Zürich"
+  ],
+  "proof_hits": [
+   "gtm",
+   "international",
+   "launch",
+   "demand",
+   "content",
+   "brand",
+   "positioning",
+   "messaging",
+   "ai"
+  ],
+  "scope_hits": [
+   "own the",
+   "end to end"
+  ],
+  "location_priority": 1,
+  "where": "Zürich",
+  "contract_friendly": false,
+  "job_type": "full-time",
+  "rank": 6.5,
+  "years_required": null,
+  "company_proposed_before": false,
+  "seen_before": false,
+  "description_excerpt": "Join the Wingtra team and become part of this venture-backed robotics scaleup with a global and international team of 125+ dedicated Wingtranauts who want to see their actions have a positive and lasting impact on the world. Founded more than 8 years ago at ETH Zurich, Europe’s leading robotics university, our goal is to build the best aerial robots to digitize the world at the push of a button and set the basis for faster and better decisions. Wingtra provides efficient and reliable data solutions to a variety of industries ranging from mining, construction and agriculture to humanitarian org"
+ },
+ {
+  "source": "ATS/lever",
+  "sources": [
+   "ATS/lever"
+  ],
+  "title": "Lifecycle Marketing Manager | Uresta",
+  "company": "bloom",
+  "location": "Remote",
+  "remote": true,
+  "posted_at": "2026-12-09T22:04:30+00:00",
+  "employment_type": "Full Time",
+  "salary": "",
+  "url": "https://jobs.lever.co/bloom/72093fe4-36b4-4822-bcf9-7811d436ab7c",
+  "apply_url": "https://jobs.lever.co/bloom/72093fe4-36b4-4822-bcf9-7811d436ab7c",
+  "ats": "lever",
+  "ats_slug": "bloom",
+  "ats_id": "72093fe4-36b4-4822-bcf9-7811d436ab7c",
+  "workplace": "remote",
+  "tier": 2,
+  "score": 6.5,
+  "rubric": "Role 2 · Proof 2.0 · Scope 1 · Seniority 1 · Work rule 0.5 = 6.5/10",
+  "gates_failed": [],
+  "gates_flagged": [
+   "Work rule: Remote, region not stated"
+  ],
+  "proof_hits": [
+   "referral",
+   "launch",
+   "content",
+   "brand",
+   "messaging",
+   "startup",
+   "founder",
+   "ai",
+   "automation"
+  ],
+  "scope_hits": [
+   "end-to-end"
+  ],
+  "location_priority": 1,
+  "where": "Remote, region not stated",
+  "contract_friendly": false,
+  "job_type": "full-time",
+  "rank": 6.5,
+  "years_required": null,
+  "company_proposed_before": false,
+  "seen_before": false,
+  "description_excerpt": "Bloom is a full-service workplace design consultancy, and we're excited to represent our client in their search. As Talent Advisors, we'll be your point of contact throughout the recruitment process, ensuring smooth communication between you and our client. At Bloom, we believe in a personal touch - every resume is reviewed by a human to ensure a fair and consistent interview process. If you’re selected, you’ll directly join our client’s team. We look forward to reviewing your application, and you can expect to hear from us within two weeks of applying! If you want to learn more about our appr"
  }
 ]
